@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-03",
+  "localDateLabel": "Thursday, December 3, 2026",
+  "summary": "Today’s pulse tracks Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv, Nvidia CEO Jensen Huang testifies publicly about relationship with alleged Chinese spy – live, and Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – UK politics live. Across BBC, Guardian, and Ars Technica, the strongest repeated signals are british, china, and country. In the background, Ford recalls 704,000 light trucks after two deaths from carbon monoxide and China proposes ‘emotions kill switch’ for robot companions keep the wider picture in motion.",
+  "headlines": [
+    {
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "description": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 15:10:27 GMT"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang testifies publicly about relationship with alleged Chinese spy – live",
+      "description": "Senators expected to grill Nvidia CEO over his affair and whether his decisions created a national security risk for the US Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+      "publishedAt": "Thu, 03 Dec 2026 15:09:42 GMT"
+    },
+    {
+      "title": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – UK politics live",
+      "description": "Reform leader rebukes his home affairs spokesman for having previous claim that former Tories were banned from policy decisions Nigel Farage , the Reform UK leader, and Zia Yusuf , the party’s home affairs spokesperson, are holding a press conference now. In their opening speeches, Farage and Yusuf set out claims that rejoining the EU could lead to two million people they described as “small boat migrants” coming to Britain. A country-by-country analysis of how the top 20 nations represented in small boat crossings has found that by 2036 there will be 10.6 million residents of Europe, eligible for citizenship, who were born in one of these small boats nations. Of these 10.6m, on the basis of current trends, it is expected that at least 9m would attain EU citizenship, giving them the absolute right to migrate to the UK and immediately begin to access the welfare state and the NHS on an equal basis to British citizens.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
+      "publishedAt": "Thu, 03 Dec 2026 15:07:41 GMT"
+    },
+    {
+      "title": "Ford recalls 704,000 light trucks after two deaths from carbon monoxide",
+      "description": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
+      "sourceId": "ars",
+      "sourceName": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/",
+      "link": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+      "publishedAt": "Thu, 03 Dec 2026 15:00:02 +0000"
+    },
+    {
+      "title": "China proposes ‘emotions kill switch’ for robot companions",
+      "description": "Concerns about users becoming emotionally dependent on humanoid machines prompt new rules on human-computer interactions China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the country’s robotics sector, which it sees not just as a future engine of economic growth but as a potential solution to its looming demographic crisis, a vision in which robots replace the dwindling workforce and take care of ageing citizens.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+      "publishedAt": "Thu, 03 Dec 2026 14:59:11 GMT"
+    },
+    {
+      "title": "British police fly to Grenada to investigate suspicious death of UK national",
+      "description": "Met officers to spend a week on Caribbean island after campaign by family of Andrew Frederick, whose body was found in January Metropolitan police officers have flown to the Caribbean to investigate the suspicious death of a British man in Grenada after an almost year-long campaign by his family. Andrew Frederick’s body was found in a ransacked property in Grenada on 4 January. The 47-year-old British national was last known to be safe and well when he spoke to his girlfriend on the phone at about 11pm two days earlier, police said.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2026/dec/03/british-police-grenada-death-uk-national",
+      "publishedAt": "Thu, 03 Dec 2026 14:57:17 GMT"
+    }
+  ],
+  "headlinePool": [
+    {
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "description": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 15:10:27 GMT"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang testifies publicly about relationship with alleged Chinese spy – live",
+      "description": "Senators expected to grill Nvidia CEO over his affair and whether his decisions created a national security risk for the US Huang will be questioned about his relationship with a suspected Chinese asset, how Nvidia chips have ended up in China, and whether the company fully complied with US export controls.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+      "publishedAt": "Thu, 03 Dec 2026 15:09:42 GMT"
+    },
+    {
+      "title": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – UK politics live",
+      "description": "Reform leader rebukes his home affairs spokesman for having previous claim that former Tories were banned from policy decisions Nigel Farage , the Reform UK leader, and Zia Yusuf , the party’s home affairs spokesperson, are holding a press conference now. In their opening speeches, Farage and Yusuf set out claims that rejoining the EU could lead to two million people they described as “small boat migrants” coming to Britain. A country-by-country analysis of how the top 20 nations represented in small boat crossings has found that by 2036 there will be 10.6 million residents of Europe, eligible for citizenship, who were born in one of these small boats nations. Of these 10.6m, on the basis of current trends, it is expected that at least 9m would attain EU citizenship, giving them the absolute right to migrate to the UK and immediately begin to access the welfare state and the NHS on an equal basis to British citizens.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
+      "publishedAt": "Thu, 03 Dec 2026 15:07:41 GMT"
+    },
+    {
+      "title": "Ford recalls 704,000 light trucks after two deaths from carbon monoxide",
+      "description": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
+      "sourceId": "ars",
+      "sourceName": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/",
+      "link": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+      "publishedAt": "Thu, 03 Dec 2026 15:00:02 +0000"
+    },
+    {
+      "title": "China proposes ‘emotions kill switch’ for robot companions",
+      "description": "Concerns about users becoming emotionally dependent on humanoid machines prompt new rules on human-computer interactions China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the country’s robotics sector, which it sees not just as a future engine of economic growth but as a potential solution to its looming demographic crisis, a vision in which robots replace the dwindling workforce and take care of ageing citizens.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+      "publishedAt": "Thu, 03 Dec 2026 14:59:11 GMT"
+    },
+    {
+      "title": "British police fly to Grenada to investigate suspicious death of UK national",
+      "description": "Met officers to spend a week on Caribbean island after campaign by family of Andrew Frederick, whose body was found in January Metropolitan police officers have flown to the Caribbean to investigate the suspicious death of a British man in Grenada after an almost year-long campaign by his family. Andrew Frederick’s body was found in a ransacked property in Grenada on 4 January. The 47-year-old British national was last known to be safe and well when he spoke to his girlfriend on the phone at about 11pm two days earlier, police said.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2026/dec/03/british-police-grenada-death-uk-national",
+      "publishedAt": "Thu, 03 Dec 2026 14:57:17 GMT"
+    },
+    {
+      "title": "No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – business live",
+      "description": "Andy Burnham says ‘we all need to be concerned’ about speed of AI, but not ‘alarmed’ This week, the National Security Agency told operators of national security systems to accelerate their move to post-quantum cryptography immediately, and eight of the largest technology companies backed the call. Andersen Cheng, a London-based cyber security entrepreneur and chief executive at Post-Quantum, agrees, but warns that migration “will take many years”. Two points need saying plainly. First, no one has publicly shown that RSA [encryption] is broken, and US agencies say there is no immediate, widespread threat. Second, that is no comfort. Adversaries are collecting encrypted traffic today so they can read it once the means exist. This is ‘harvest now, decrypt later’, a threat Post-Quantum identified in 2016. AI-assisted research, not only quantum computing, has shortened the time left for a safe migration. The research Anthropic published shows that no single family of mathematics should be trusted alone. For ten years we have warned that encrypted data stolen today will be read tomorrow. This week, tomorrow moved closer. Nobody should wait for proof that a system is broken, because by then the data is already gone. Start with what matters most, make it quantum-safe end to end, and keep a way to communicate when the main network cannot be trusted. Frontier SI [super intelligence] have engaged with the US government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use”. NSS [national security systems], critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems. Adversaries are already collecting encrypted information to decrypt once the capabilities become available. Today’s advisory from our US counterparts, NSA, which discusses a threat to certain forms of cryptographic systems currently in use, reflects the importance of our advice that organisations with high value data, running critical systems, or with complex technical dependencies, should be working towards the NCSC’s advised timelines to post-quantum cryptography (PQC) migration , with a particular focus on completing the highest priority actions by 1 January 2031.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+      "publishedAt": "Thu, 03 Dec 2026 14:56:34 GMT"
+    },
+    {
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "description": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 14:55:41 GMT"
+    },
+    {
+      "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
+      "description": "European Commission says Facebook and Instagram owner has left users exposed to ‘risk of severe financial losses’ EU authorities have accused the owner of Facebook and Instagram of failing to crack down on scam ads that were said to have left users on its sites exposed to “a risk of severe financial losses”. The European Commission said Meta was in breach of the EU’s Digital Services Act (DSA) over alleged failings to protect users from scammers.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+      "publishedAt": "Thu, 03 Dec 2026 14:51:54 GMT"
+    },
+    {
+      "title": "Muslim peer decries decision to hide women behind screens at university Islamic society talk",
+      "description": "Experts say seating arrangements at Bristol event may breach UK equality laws and reinforce harmful and inaccurate stereotypes A leading Muslim peer has warned that a university Islamic society event where female attenders were segregated behind screens may have breached equality law, echoing concerns raised by other women’s rights campaigners. Shaista Gohir said she was shocked by the seating arrangements at the University of the West of England (UWE) event in Bristol, and that they reinforced harmful stereotypes about the religion at a time of rising anti-Muslim hostility.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/society/2026/dec/03/muslim-peer-decries-decision-to-hide-women-behind-screens-at-university-islamic-society-talk",
+      "publishedAt": "Thu, 03 Dec 2026 14:50:58 GMT"
+    },
+    {
+      "title": "Flock&#039;s cameras are everywhere. Its customers are starting to disappear",
+      "description": "Flock is realizing that mass surveillance has a PR problem.",
+      "sourceId": "ars",
+      "sourceName": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/",
+      "link": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
+      "publishedAt": "Thu, 03 Dec 2026 14:50:20 +0000"
+    },
+    {
+      "title": "Pilot and passenger dead after small plane crashes into Texas home and bursts into flames",
+      "description": "Home south-east of Dallas was occupied but no one on ground was injured, officials say Emergency crews responded shortly before 5 pm on Wednesday to the property on a rural road in Scurry, said Sgt Juan Gutierrez with the state department of public safety. TV helicopter footage showed smoke billowing out from a collapsed carport attached to the one-story house.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/03/dallas-texas-plane-crash-home",
+      "publishedAt": "Thu, 03 Dec 2026 14:48:19 GMT"
+    },
+    {
+      "title": "Man guilty of witness intimidation against woman at Manchester rape trial",
+      "description": "Richard Jackson admitted offence against woman drugged by husband then allegedly raped by other men A man has been convicted of witness intimidation after he called a woman who was drugged and raped by her husband a “lying bitch” inside a court building. Richard Jackson, 35, was arrested at Minshull Street crown court in Manchester on Friday after the incident, which can now be reported after restrictions were lifted by a judge at Manchester magistrates court.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/03/man-guilty-witness-intimidation-manchester-rape-trial",
+      "publishedAt": "Thu, 03 Dec 2026 14:44:08 GMT"
+    },
+    {
+      "title": "Rapid growth in children’s homes in England attracting ‘shady world’ of criminal gangs",
+      "description": "Hundreds of children continue to live in illegal, unregistered homes without safeguards, Ofsted finds The rapid growth in children’s homes in England is attracting a “shady world” of profiteers, money launderers and criminal gangs as operators and staff, according to findings by the sector’s watchdog. Ofsted, which is responsible for inspecting children’s homes funded by local authorities, said hundreds of children in England “continue to live in illegal, unregistered children’s homes, without the safeguards and independent oversight meant to keep them safe”.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/education/2026/dec/03/childrens-homes-illegal-england-criminal-gangs-ofsted",
+      "publishedAt": "Thu, 03 Dec 2026 14:39:38 GMT"
+    },
+    {
+      "title": "Russia’s Kyiv attacks ‘have potential to escalate’, Germany’s defence minister warns – Europe live",
+      "description": "Comments from Boris Pistorius come after the Kyiv embassies of both Germany and UK were damaged by Russian attacks Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last weekend’s electoral win over the Socialist prime minister, Pedro Sánchez. PP’s leader and most likely future prime minister Alberto Núñez Feijóo and Vox’s Santiago Abascal agreed on establishing “a small negotiating team … to look into the policy details that are to guide the new administration.”",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
+      "publishedAt": "Thu, 03 Dec 2026 14:36:44 GMT"
+    }
+  ],
+  "sources": [
+    {
+      "id": "bbc",
+      "name": "BBC World",
+      "siteUrl": "https://www.bbc.com/news/world"
+    },
+    {
+      "id": "guardian",
+      "name": "The Guardian World",
+      "siteUrl": "https://www.theguardian.com/world"
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "siteUrl": "https://arstechnica.com/"
+    }
+  ],
+  "theme": "newsprint",
+  "layout": "poster",
+  "seed": "2026-12-03-4555da5e",
+  "generatedAt": "2026-12-03T15:12:43.713Z"
+}
