@@ -1,198 +1,198 @@
 {
-  "date": "2026-12-04",
-  "localDateLabel": "Friday, December 4, 2026",
-  "summary": "Today’s pulse tracks US Supreme Court will not stop Fort Hood attacker's execution, Federal court allows Kennedy Center&apos;s main building to close for renovations, and Cuba condemns plane dropping leaflets for 'violation' of its airspace. Across BBC, NPR, Guardian, and Ars Technica, the strongest repeated signals are trump, center, and close. In the background, Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live and Robo-soldier startup imploding after co-founder firing, missed payrolls keep the wider picture in motion.",
+  "date": "2026-12-05",
+  "localDateLabel": "Saturday, December 5, 2026",
+  "summary": "Today’s pulse tracks US military executes Fort Hood attacker by firing squad, Three foreigners among eight killed in militant attack on Pakistan mine, and US official: China tested a new kind of space weapon nobody else has. Across BBC, Ars Technica, and Guardian, the strongest repeated signals are during, firing, and squad. In the background, Greece tax site temporarily taken offline over cyber-attack and Two men die during Channel crossing, taking toll to three in two days keep the wider picture in motion.",
   "headlines": [
     {
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "description": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 21:00:52 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 20:41:14 GMT"
     },
     {
-      "title": "Federal court allows Kennedy Center&apos;s main building to close for renovations",
-      "description": "The judge wrote that the center&apos;s main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\"",
-      "sourceId": "npr",
-      "sourceName": "NPR Top Stories",
-      "sourceUrl": "https://www.npr.org/",
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
-      "publishedAt": "Fri, 04 Dec 2026 15:55:52 -0500"
-    },
-    {
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 20:54:46 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 20:30:55 GMT"
     },
     {
-      "title": "Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live",
-      "description": "President says renovations will only begin once administration and others involved ‘are given recognition’ but judge upheld earlier injunction blocking adding Trump’s name Huang Senate hearing exposes Republicans’ growing rift with Trump Democratic voters on Schumer’s re-election as Senate majority leader: ‘We feel so betrayed’ Bolton, 78, was accused of using a personal email address and messaging app to share more than 1,000 pages of diary-style notes containing national security information with two close relatives who did not have security clearance. The relatives were later revealed to be his wife and daughter.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-      "publishedAt": "Fri, 04 Dec 2026 20:54:36 GMT"
-    },
-    {
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "description": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "description": "\"China appears to have done something the United States has not done.\"",
       "sourceId": "ars",
       "sourceName": "Ars Technica",
       "sourceUrl": "https://arstechnica.com/",
-      "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "publishedAt": "Fri, 04 Dec 2026 20:37:49 +0000"
+      "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "publishedAt": "Sat, 05 Dec 2026 20:24:32 +0000"
     },
     {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "description": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 20:13:49 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 20:16:36 GMT"
+    },
+    {
+      "title": "Two men die during Channel crossing, taking toll to three in two days",
+      "description": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during crossings in the English Channel over the last two days. Kent police were notified at 12.55pm on Saturday of “concern for two men during a small vessel crossing in the English Channel”.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
+      "publishedAt": "Sat, 05 Dec 2026 19:55:22 GMT"
+    },
+    {
+      "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
+      "description": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safe Pete Hegseth finally got what he wanted. After all the legal to-ing and fro-ing, after all the talk of constitutional rights and “unlawful command influence”, after the brouhaha over his aborted plan to livestream the firing squad execution around the world, the defense secretary has at last put an end to the life of Nidal Hasan .",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
+      "publishedAt": "Sat, 05 Dec 2026 19:32:56 GMT"
     }
   ],
   "headlinePool": [
     {
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "description": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 21:00:52 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 20:41:14 GMT"
     },
     {
-      "title": "Federal court allows Kennedy Center&apos;s main building to close for renovations",
-      "description": "The judge wrote that the center&apos;s main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\"",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 20:30:55 GMT"
+    },
+    {
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "description": "\"China appears to have done something the United States has not done.\"",
+      "sourceId": "ars",
+      "sourceName": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/",
+      "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "publishedAt": "Sat, 05 Dec 2026 20:24:32 +0000"
+    },
+    {
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 20:16:36 GMT"
+    },
+    {
+      "title": "Two men die during Channel crossing, taking toll to three in two days",
+      "description": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during crossings in the English Channel over the last two days. Kent police were notified at 12.55pm on Saturday of “concern for two men during a small vessel crossing in the English Channel”.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
+      "publishedAt": "Sat, 05 Dec 2026 19:55:22 GMT"
+    },
+    {
+      "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
+      "description": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safe Pete Hegseth finally got what he wanted. After all the legal to-ing and fro-ing, after all the talk of constitutional rights and “unlawful command influence”, after the brouhaha over his aborted plan to livestream the firing squad execution around the world, the defense secretary has at last put an end to the life of Nidal Hasan .",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
+      "publishedAt": "Sat, 05 Dec 2026 19:32:56 GMT"
+    },
+    {
+      "title": "&apos;I am certainly not a hero.&apos; Luigi Mangione pens apology letter ahead of sentencing",
+      "description": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
       "sourceId": "npr",
       "sourceName": "NPR Top Stories",
       "sourceUrl": "https://www.npr.org/",
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
-      "publishedAt": "Fri, 04 Dec 2026 15:55:52 -0500"
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+      "publishedAt": "Sat, 05 Dec 2026 14:27:13 -0500"
     },
     {
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "sourceId": "bbc",
-      "sourceName": "BBC World",
-      "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 20:54:46 GMT"
-    },
-    {
-      "title": "Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live",
-      "description": "President says renovations will only begin once administration and others involved ‘are given recognition’ but judge upheld earlier injunction blocking adding Trump’s name Huang Senate hearing exposes Republicans’ growing rift with Trump Democratic voters on Schumer’s re-election as Senate majority leader: ‘We feel so betrayed’ Bolton, 78, was accused of using a personal email address and messaging app to share more than 1,000 pages of diary-style notes containing national security information with two close relatives who did not have security clearance. The relatives were later revealed to be his wife and daughter.",
+      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+      "description": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-      "publishedAt": "Fri, 04 Dec 2026 20:54:36 GMT"
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "publishedAt": "Sat, 05 Dec 2026 19:15:21 GMT"
     },
     {
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "description": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-      "sourceId": "ars",
-      "sourceName": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/",
-      "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "publishedAt": "Fri, 04 Dec 2026 20:37:49 +0000"
+      "title": "Chicago man arrested in Michigan after allegedly activating sprinkler system on coast guard boat",
+      "description": "Authorities say man also shattered windows of government building before boat incident on state’s upper peninsula A 27-year-old Chicago man shattered the windows of a government building in Michigan on Friday night, before sneaking on to a US Coast Guard boat and activating its sprinkler system, state authorities say. It’s unclear how the man gained access to the Biscayne Bay, a 140ft vessel moored in St Ignace, a lakeside city at the south-eastern tip of Michigan’s upper peninsula.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat",
+      "publishedAt": "Sat, 05 Dec 2026 19:09:49 GMT"
     },
     {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "description": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 20:13:49 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 19:04:15 GMT"
     },
     {
-      "title": "Chrome will stop trusting popular HTTPS certificates in March",
-      "description": "Google is suddenly hitting the gas on post-quantum HTTPS.",
-      "sourceId": "ars",
-      "sourceName": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/",
-      "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
-      "publishedAt": "Fri, 04 Dec 2026 20:09:20 +0000"
+      "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
+      "description": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people The report, conducted by economics and policy advisory firm Mandala on behalf of the Victorian Treaty Authority, found the treaty would contribute at least $2.3bn in economic value to the state over the next 10 years – 2.5 times its cost.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
+      "publishedAt": "Sat, 05 Dec 2026 19:00:35 GMT"
     },
     {
-      "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
-      "description": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
+      "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
+      "description": "Guardian readers say basic insurance is becoming completely unaffordable as the industry points to major payouts made in the face of extreme weather and the climate crisis The cost of insuring his Brisbane home and contents had increased by 533% since 2010. Despite switching insurers four times in search of a better deal, the 76-year-old says his premium kept climbing. It almost doubled between 2020 and 2024, before rising by nearly a quarter again over the past two years.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
+      "publishedAt": "Sat, 05 Dec 2026 19:00:33 GMT"
+    },
+    {
+      "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
+      "description": "State health department says resident died from ‘congenital measles’, passed from mother to infant during pregnancy Health officials in Indiana have reported the state’s first measles-related death connected to an ongoing outbreak there. In a statement issued on Friday, the Indiana department of health said that a resident of DeKalb county had died from “congenital measles, a measles infection passed from mother to infant during pregnancy”.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak",
+      "publishedAt": "Sat, 05 Dec 2026 18:58:52 GMT"
+    },
+    {
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 20:03:12 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 18:55:01 GMT"
     },
     {
-      "title": "Ars Live: How to make sure AI benefits society",
-      "description": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "sourceId": "ars",
-      "sourceName": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/",
-      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "publishedAt": "Fri, 04 Dec 2026 19:48:39 +0000"
-    },
-    {
-      "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
-      "description": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night.",
+      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+      "description": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
       "sourceId": "npr",
       "sourceName": "NPR Top Stories",
       "sourceUrl": "https://www.npr.org/",
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
-      "publishedAt": "Fri, 04 Dec 2026 14:43:17 -0500"
-    },
-    {
-      "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
-      "description": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
-      "sourceId": "ars",
-      "sourceName": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/",
-      "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
-      "publishedAt": "Fri, 04 Dec 2026 19:39:23 +0000"
-    },
-    {
-      "title": "Burnham delays water industry bill after demanding route to public ownership",
-      "description": "Exclusive: PM demands more radical version of legislation that will reshape regulation in England and Wales and make it easier to take control of failing firms Ministers have delayed a long-awaited bill to reshape the water industry after Andy Burnham demanded a more radical rewrite to pave the way for public ownership. The environment secretary, Angela Eagle, has been redrafting key parts of the legislation, which will reshape regulation in England and Wales and make it easier for the state to take control of failing companies such as Thames Water.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
-      "publishedAt": "Fri, 04 Dec 2026 19:37:56 GMT"
-    },
-    {
-      "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
-      "description": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
-      "sourceId": "npr",
-      "sourceName": "NPR Top Stories",
-      "sourceUrl": "https://www.npr.org/",
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
-      "publishedAt": "Fri, 04 Dec 2026 14:33:51 -0500"
-    },
-    {
-      "title": "Chinese Princeton student ordered to be released from ICE detention facility",
-      "description": "A district judge ruled that Eva Yi Xie, who was detained at DC airport two weeks ago, to be freed A Chinese neuroscience researcher at Princeton University has been released from an immigrant detention facility in Virginia following her arrest two weeks ago as she tried to catch a flight after a conference in Washington DC, her attorney said. US district judge Anthony Trenga ordered Eva Yi Xie to be freed, which happened around midnight on Thursday after the ruling, and barred immigration officials from taking her into custody again while her asylum case is pending.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release",
-      "publishedAt": "Fri, 04 Dec 2026 19:25:01 GMT"
-    },
-    {
-      "title": "John Bolton sentenced to six months in prison for mishandling classified information",
-      "description": "Bolton became a political enemy of Trump after serving under him and had pleaded guilty in June John Bolton, the former US national security adviser who became a political enemy of Donald Trump after serving under him, has been sentenced to six months in prison for mishandling classified information. US district judge Theodore Chuang sentenced Bolton, 78, for violating the Espionage Act for keeping notes taken from classified national security meetings on a home computer and sending those notes to his wife and daughter over email. Bolton pleaded guilty in June to a charge of mishandling classified information.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence",
-      "publishedAt": "Fri, 04 Dec 2026 19:20:09 GMT"
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+      "publishedAt": "Sat, 05 Dec 2026 13:25:34 -0500"
     }
   ],
   "sources": [
@@ -202,23 +202,18 @@
       "siteUrl": "https://www.bbc.com/news/world"
     },
     {
-      "id": "npr",
-      "name": "NPR Top Stories",
-      "siteUrl": "https://www.npr.org/"
+      "id": "ars",
+      "name": "Ars Technica",
+      "siteUrl": "https://arstechnica.com/"
     },
     {
       "id": "guardian",
       "name": "The Guardian World",
       "siteUrl": "https://www.theguardian.com/world"
-    },
-    {
-      "id": "ars",
-      "name": "Ars Technica",
-      "siteUrl": "https://arstechnica.com/"
     }
   ],
-  "theme": "newsprint",
-  "layout": "ticker",
-  "seed": "2026-12-04-4555da5f",
-  "generatedAt": "2026-12-04T21:04:59.318Z"
+  "theme": "sunprint",
+  "layout": "orbit",
+  "seed": "2026-12-05-4555da60",
+  "generatedAt": "2026-12-05T20:47:26.985Z"
 }

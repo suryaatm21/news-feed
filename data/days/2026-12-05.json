@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-05",
+  "localDateLabel": "Saturday, December 5, 2026",
+  "summary": "Today’s pulse tracks US military executes Fort Hood attacker by firing squad, Three foreigners among eight killed in militant attack on Pakistan mine, and US official: China tested a new kind of space weapon nobody else has. Across BBC, Ars Technica, and Guardian, the strongest repeated signals are during, firing, and squad. In the background, Greece tax site temporarily taken offline over cyber-attack and Two men die during Channel crossing, taking toll to three in two days keep the wider picture in motion.",
+  "headlines": [
+    {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 20:41:14 GMT"
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 20:30:55 GMT"
+    },
+    {
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "description": "\"China appears to have done something the United States has not done.\"",
+      "sourceId": "ars",
+      "sourceName": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/",
+      "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "publishedAt": "Sat, 05 Dec 2026 20:24:32 +0000"
+    },
+    {
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 20:16:36 GMT"
+    },
+    {
+      "title": "Two men die during Channel crossing, taking toll to three in two days",
+      "description": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during crossings in the English Channel over the last two days. Kent police were notified at 12.55pm on Saturday of “concern for two men during a small vessel crossing in the English Channel”.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
+      "publishedAt": "Sat, 05 Dec 2026 19:55:22 GMT"
+    },
+    {
+      "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
+      "description": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safe Pete Hegseth finally got what he wanted. After all the legal to-ing and fro-ing, after all the talk of constitutional rights and “unlawful command influence”, after the brouhaha over his aborted plan to livestream the firing squad execution around the world, the defense secretary has at last put an end to the life of Nidal Hasan .",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
+      "publishedAt": "Sat, 05 Dec 2026 19:32:56 GMT"
+    }
+  ],
+  "headlinePool": [
+    {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 20:41:14 GMT"
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 20:30:55 GMT"
+    },
+    {
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "description": "\"China appears to have done something the United States has not done.\"",
+      "sourceId": "ars",
+      "sourceName": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/",
+      "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "publishedAt": "Sat, 05 Dec 2026 20:24:32 +0000"
+    },
+    {
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 20:16:36 GMT"
+    },
+    {
+      "title": "Two men die during Channel crossing, taking toll to three in two days",
+      "description": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during crossings in the English Channel over the last two days. Kent police were notified at 12.55pm on Saturday of “concern for two men during a small vessel crossing in the English Channel”.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
+      "publishedAt": "Sat, 05 Dec 2026 19:55:22 GMT"
+    },
+    {
+      "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
+      "description": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safe Pete Hegseth finally got what he wanted. After all the legal to-ing and fro-ing, after all the talk of constitutional rights and “unlawful command influence”, after the brouhaha over his aborted plan to livestream the firing squad execution around the world, the defense secretary has at last put an end to the life of Nidal Hasan .",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
+      "publishedAt": "Sat, 05 Dec 2026 19:32:56 GMT"
+    },
+    {
+      "title": "&apos;I am certainly not a hero.&apos; Luigi Mangione pens apology letter ahead of sentencing",
+      "description": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
+      "sourceId": "npr",
+      "sourceName": "NPR Top Stories",
+      "sourceUrl": "https://www.npr.org/",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+      "publishedAt": "Sat, 05 Dec 2026 14:27:13 -0500"
+    },
+    {
+      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+      "description": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "publishedAt": "Sat, 05 Dec 2026 19:15:21 GMT"
+    },
+    {
+      "title": "Chicago man arrested in Michigan after allegedly activating sprinkler system on coast guard boat",
+      "description": "Authorities say man also shattered windows of government building before boat incident on state’s upper peninsula A 27-year-old Chicago man shattered the windows of a government building in Michigan on Friday night, before sneaking on to a US Coast Guard boat and activating its sprinkler system, state authorities say. It’s unclear how the man gained access to the Biscayne Bay, a 140ft vessel moored in St Ignace, a lakeside city at the south-eastern tip of Michigan’s upper peninsula.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat",
+      "publishedAt": "Sat, 05 Dec 2026 19:09:49 GMT"
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 19:04:15 GMT"
+    },
+    {
+      "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
+      "description": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people The report, conducted by economics and policy advisory firm Mandala on behalf of the Victorian Treaty Authority, found the treaty would contribute at least $2.3bn in economic value to the state over the next 10 years – 2.5 times its cost.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
+      "publishedAt": "Sat, 05 Dec 2026 19:00:35 GMT"
+    },
+    {
+      "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
+      "description": "Guardian readers say basic insurance is becoming completely unaffordable as the industry points to major payouts made in the face of extreme weather and the climate crisis The cost of insuring his Brisbane home and contents had increased by 533% since 2010. Despite switching insurers four times in search of a better deal, the 76-year-old says his premium kept climbing. It almost doubled between 2020 and 2024, before rising by nearly a quarter again over the past two years.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
+      "publishedAt": "Sat, 05 Dec 2026 19:00:33 GMT"
+    },
+    {
+      "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
+      "description": "State health department says resident died from ‘congenital measles’, passed from mother to infant during pregnancy Health officials in Indiana have reported the state’s first measles-related death connected to an ongoing outbreak there. In a statement issued on Friday, the Indiana department of health said that a resident of DeKalb county had died from “congenital measles, a measles infection passed from mother to infant during pregnancy”.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak",
+      "publishedAt": "Sat, 05 Dec 2026 18:58:52 GMT"
+    },
+    {
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 18:55:01 GMT"
+    },
+    {
+      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+      "description": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
+      "sourceId": "npr",
+      "sourceName": "NPR Top Stories",
+      "sourceUrl": "https://www.npr.org/",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+      "publishedAt": "Sat, 05 Dec 2026 13:25:34 -0500"
+    }
+  ],
+  "sources": [
+    {
+      "id": "bbc",
+      "name": "BBC World",
+      "siteUrl": "https://www.bbc.com/news/world"
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "siteUrl": "https://arstechnica.com/"
+    },
+    {
+      "id": "guardian",
+      "name": "The Guardian World",
+      "siteUrl": "https://www.theguardian.com/world"
+    }
+  ],
+  "theme": "sunprint",
+  "layout": "orbit",
+  "seed": "2026-12-05-4555da60",
+  "generatedAt": "2026-12-05T20:47:26.985Z"
+}
