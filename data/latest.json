@@ -1,219 +1,214 @@
 {
-  "date": "2026-12-05",
-  "localDateLabel": "Saturday, December 5, 2026",
-  "summary": "Today’s pulse tracks US military executes Fort Hood attacker by firing squad, Three foreigners among eight killed in militant attack on Pakistan mine, and US official: China tested a new kind of space weapon nobody else has. Across BBC, Ars Technica, and Guardian, the strongest repeated signals are during, firing, and squad. In the background, Greece tax site temporarily taken offline over cyber-attack and Two men die during Channel crossing, taking toll to three in two days keep the wider picture in motion.",
+  "date": "2026-12-06",
+  "localDateLabel": "Sunday, December 6, 2026",
+  "summary": "Today’s pulse tracks Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates, Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance, and Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US. Across Guardian and BBC, the strongest repeated signals are netanyahu, israel, and government. In the background, Southern California beaches close after storm-related sewage spills into ocean and Runner hurt in Colombia crash improving, say team keep the wider picture in motion.",
   "headlines": [
     {
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "sourceId": "bbc",
-      "sourceName": "BBC World",
-      "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 20:41:14 GMT"
-    },
-    {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "sourceId": "bbc",
-      "sourceName": "BBC World",
-      "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 20:30:55 GMT"
-    },
-    {
-      "title": "US official: China tested a new kind of space weapon nobody else has",
-      "description": "\"China appears to have done something the United States has not done.\"",
-      "sourceId": "ars",
-      "sourceName": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/",
-      "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-      "publishedAt": "Sat, 05 Dec 2026 20:24:32 +0000"
-    },
-    {
-      "title": "Greece tax site temporarily taken offline over cyber-attack",
-      "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-      "sourceId": "bbc",
-      "sourceName": "BBC World",
-      "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 20:16:36 GMT"
-    },
-    {
-      "title": "Two men die during Channel crossing, taking toll to three in two days",
-      "description": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during crossings in the English Channel over the last two days. Kent police were notified at 12.55pm on Saturday of “concern for two men during a small vessel crossing in the English Channel”.",
+      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+      "description": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister Speaking shortly after announcing that he had told president Isaac Herzog of his success in forming a government, Gadi Eisenkot addressed the IDF’s conscription laws, stating that forming a broad unity government capable of passing a non-compromised conscription law was not an option. “I can look you in the eye and say with certainty that such a government is not possible. Time and again, that possibility was rejected out of hand. I was not the one who rejected it. Anyone who tells you otherwise is knowingly lying,” he said.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
-      "publishedAt": "Sat, 05 Dec 2026 19:55:22 GMT"
+      "link": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+      "publishedAt": "Sun, 06 Dec 2026 20:38:27 GMT"
     },
     {
-      "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
-      "description": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safe Pete Hegseth finally got what he wanted. After all the legal to-ing and fro-ing, after all the talk of constitutional rights and “unlawful command influence”, after the brouhaha over his aborted plan to livestream the firing squad execution around the world, the defense secretary has at last put an end to the life of Nidal Hasan .",
+      "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+      "description": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December On Sunday, the same place was home to the largest Jewish gathering in the nation’s history. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
-      "publishedAt": "Sat, 05 Dec 2026 19:32:56 GMT"
+      "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+      "publishedAt": "Sun, 06 Dec 2026 20:33:49 GMT"
+    },
+    {
+      "title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
+      "description": "Likely new Israeli PM will try to distance himself from Netanyahu’s toxic legacy but there is a ‘lot of scepticism’ in Washington The Israeli opposition leader, Gadi Eisenkot, looks likely to have ousted Benjamin Netanyahu, the prime minister who has both captivated and frustrated successive US administrations and increasingly turned American public opinion against Israel. Netanyahu’s exit, if it comes, will give Eisenkot an opportunity to distance Israel from the ex-prime minister’s toxic legacy, but the damage done to US support for Israel, once a bedrock of US foreign policy, will leave him with an uphill battle.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
+      "publishedAt": "Sun, 06 Dec 2026 20:20:17 GMT"
+    },
+    {
+      "title": "Southern California beaches close after storm-related sewage spills into ocean",
+      "description": "Closure affects beaches in Los Angeles and Ventura as discharge poses health risks to swimmers and surfers Several beaches in Los Angeles and Ventura are scheduled to be closed until Monday after millions of gallons of sewage and storm runoff were discharged, posing a health risk to swimmers and surfers in southern California. The Los Angeles county department of public health and the county of Ventura issued statements on Thursday and Friday warning beach visitors to avoid the coastal strip extending from the Ventura county line down to Las Tunas State Beach.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
+      "publishedAt": "Sun, 06 Dec 2026 20:00:04 GMT"
+    },
+    {
+      "title": "Runner hurt in Colombia crash improving, say team",
+      "description": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 19:42:03 GMT"
+    },
+    {
+      "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+      "description": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Israel politics live – latest updates Benjamin Netanyahu looks set to be ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just yet – let alone declaring the end of the Netanyahu era. He has dominated Israeli politics for three decades, but has spent more than 10 of those years out of government. He has been ousted from the prime minister’s office twice before, in 1999 and 2021 – and after the first of those defeats left politics altogether – but he made comebacks both times.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+      "publishedAt": "Sun, 06 Dec 2026 19:34:09 GMT"
     }
   ],
   "headlinePool": [
     {
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+      "description": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister Speaking shortly after announcing that he had told president Isaac Herzog of his success in forming a government, Gadi Eisenkot addressed the IDF’s conscription laws, stating that forming a broad unity government capable of passing a non-compromised conscription law was not an option. “I can look you in the eye and say with certainty that such a government is not possible. Time and again, that possibility was rejected out of hand. I was not the one who rejected it. Anyone who tells you otherwise is knowingly lying,” he said.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+      "publishedAt": "Sun, 06 Dec 2026 20:38:27 GMT"
+    },
+    {
+      "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+      "description": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December On Sunday, the same place was home to the largest Jewish gathering in the nation’s history. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+      "publishedAt": "Sun, 06 Dec 2026 20:33:49 GMT"
+    },
+    {
+      "title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
+      "description": "Likely new Israeli PM will try to distance himself from Netanyahu’s toxic legacy but there is a ‘lot of scepticism’ in Washington The Israeli opposition leader, Gadi Eisenkot, looks likely to have ousted Benjamin Netanyahu, the prime minister who has both captivated and frustrated successive US administrations and increasingly turned American public opinion against Israel. Netanyahu’s exit, if it comes, will give Eisenkot an opportunity to distance Israel from the ex-prime minister’s toxic legacy, but the damage done to US support for Israel, once a bedrock of US foreign policy, will leave him with an uphill battle.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
+      "publishedAt": "Sun, 06 Dec 2026 20:20:17 GMT"
+    },
+    {
+      "title": "Southern California beaches close after storm-related sewage spills into ocean",
+      "description": "Closure affects beaches in Los Angeles and Ventura as discharge poses health risks to swimmers and surfers Several beaches in Los Angeles and Ventura are scheduled to be closed until Monday after millions of gallons of sewage and storm runoff were discharged, posing a health risk to swimmers and surfers in southern California. The Los Angeles county department of public health and the county of Ventura issued statements on Thursday and Friday warning beach visitors to avoid the coastal strip extending from the Ventura county line down to Las Tunas State Beach.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
+      "publishedAt": "Sun, 06 Dec 2026 20:00:04 GMT"
+    },
+    {
+      "title": "Runner hurt in Colombia crash improving, say team",
+      "description": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 20:41:14 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 19:42:03 GMT"
     },
     {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+      "description": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Israel politics live – latest updates Benjamin Netanyahu looks set to be ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just yet – let alone declaring the end of the Netanyahu era. He has dominated Israeli politics for three decades, but has spent more than 10 of those years out of government. He has been ousted from the prime minister’s office twice before, in 1999 and 2021 – and after the first of those defeats left politics altogether – but he made comebacks both times.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+      "publishedAt": "Sun, 06 Dec 2026 19:34:09 GMT"
+    },
+    {
+      "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+      "description": "Confidence vote expected within days to determine whether opposition leader can unseat current PM After three decades and two comebacks, is this the end of Netanyahu’s political career? Israel politics live – latest updates Gadi Eisenkot announced late on Sunday that he has formed an “emergency government” to oust Benjamin Netanyahu, which he will put to a vote in the Knesset this week. If it passes, the former head of Israel’s military will become its 15th prime minister, taking leadership of a country mired in a multi-front war, riven by deep domestic divisions, isolated internationally and accused of committing genocide in Gaza.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+      "publishedAt": "Sun, 06 Dec 2026 19:22:11 GMT"
+    },
+    {
+      "title": "Police advise pro-Palestine protester in Cornwall to add full stop to sign to avoid arrest",
+      "description": "Footage shows officer asking woman to amend ‘I support Palestine Action’ sign at demonstration against group’s proscription A protester was advised by police to add a full stop between the words “Palestine” and “Action” on her sign to avoid being arrested. The footage was posted online by the activist group Defend Our Juries after a demonstration on Saturday in Truro, Cornwall, against the UK’s proscription of Palestine Action as a terrorist organisation.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2026/dec/06/police-cornwall-pro-palestine-protester-sign-full-stop",
+      "publishedAt": "Sun, 06 Dec 2026 19:10:44 GMT"
+    },
+    {
+      "title": "Gambian president wins third term in tight election",
+      "description": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 20:30:55 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 18:53:33 GMT"
     },
     {
-      "title": "US official: China tested a new kind of space weapon nobody else has",
-      "description": "\"China appears to have done something the United States has not done.\"",
+      "title": "Chuck Schumer aims to use the next two years to usher in ‘Rooseveltian’ era",
+      "description": "Incoming Senate majority leader will seek to transform America into the ‘shining city on the hill’ before retiring Chuck Schumer pledged to spend the next two years working to elect Democratic supermajorities in Congress and a Democratic president to replace Donald Trump even as the incoming majority Senate leader announced his own retirement in 2028. Schumer, 76, announced he would leave his job just days after he won a bid to return as the party’s leader in the Senate, staving off a progressive-backed challenger. The New York senator has been a huge force in American politics for decades, who has at times frustrated progressive as a dedicated centrist.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-senate-retirement",
+      "publishedAt": "Sun, 06 Dec 2026 18:36:15 GMT"
+    },
+    {
+      "title": "Burnham to make decision on BBC funding within days, sources say",
+      "description": "PM likely to cut TV licence fee and offer discounts for poorer viewers in return for making streaming users pay Andy Burnham will decide the fate of the BBC within days, according to government sources, with the prime minister likely to offer a cut in the TV licence fee and discounts for poorer viewers in return for forcing more people to pay for the corporation. Burnham has been presented with a list of options for how to fund the corporation in the long term amid the decline of live television, and will make his decision before Christmas, insiders say.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
+      "publishedAt": "Sun, 06 Dec 2026 18:10:24 GMT"
+    },
+    {
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "description": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 18:02:44 GMT"
+    },
+    {
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "description": "\"We will transform you from tools of the military into symbols of prosperity.\"",
       "sourceId": "ars",
       "sourceName": "Ars Technica",
       "sourceUrl": "https://arstechnica.com/",
-      "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-      "publishedAt": "Sat, 05 Dec 2026 20:24:32 +0000"
+      "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "publishedAt": "Sun, 06 Dec 2026 17:29:12 +0000"
     },
     {
-      "title": "Greece tax site temporarily taken offline over cyber-attack",
-      "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "description": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 20:16:36 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 17:18:09 GMT"
     },
     {
-      "title": "Two men die during Channel crossing, taking toll to three in two days",
-      "description": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during crossings in the English Channel over the last two days. Kent police were notified at 12.55pm on Saturday of “concern for two men during a small vessel crossing in the English Channel”.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
-      "publishedAt": "Sat, 05 Dec 2026 19:55:22 GMT"
-    },
-    {
-      "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
-      "description": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safe Pete Hegseth finally got what he wanted. After all the legal to-ing and fro-ing, after all the talk of constitutional rights and “unlawful command influence”, after the brouhaha over his aborted plan to livestream the firing squad execution around the world, the defense secretary has at last put an end to the life of Nidal Hasan .",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
-      "publishedAt": "Sat, 05 Dec 2026 19:32:56 GMT"
-    },
-    {
-      "title": "&apos;I am certainly not a hero.&apos; Luigi Mangione pens apology letter ahead of sentencing",
-      "description": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
-      "sourceId": "npr",
-      "sourceName": "NPR Top Stories",
-      "sourceUrl": "https://www.npr.org/",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
-      "publishedAt": "Sat, 05 Dec 2026 14:27:13 -0500"
-    },
-    {
-      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-      "description": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-      "publishedAt": "Sat, 05 Dec 2026 19:15:21 GMT"
-    },
-    {
-      "title": "Chicago man arrested in Michigan after allegedly activating sprinkler system on coast guard boat",
-      "description": "Authorities say man also shattered windows of government building before boat incident on state’s upper peninsula A 27-year-old Chicago man shattered the windows of a government building in Michigan on Friday night, before sneaking on to a US Coast Guard boat and activating its sprinkler system, state authorities say. It’s unclear how the man gained access to the Biscayne Bay, a 140ft vessel moored in St Ignace, a lakeside city at the south-eastern tip of Michigan’s upper peninsula.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat",
-      "publishedAt": "Sat, 05 Dec 2026 19:09:49 GMT"
-    },
-    {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "description": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 19:04:15 GMT"
-    },
-    {
-      "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
-      "description": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people The report, conducted by economics and policy advisory firm Mandala on behalf of the Victorian Treaty Authority, found the treaty would contribute at least $2.3bn in economic value to the state over the next 10 years – 2.5 times its cost.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
-      "publishedAt": "Sat, 05 Dec 2026 19:00:35 GMT"
-    },
-    {
-      "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
-      "description": "Guardian readers say basic insurance is becoming completely unaffordable as the industry points to major payouts made in the face of extreme weather and the climate crisis The cost of insuring his Brisbane home and contents had increased by 533% since 2010. Despite switching insurers four times in search of a better deal, the 76-year-old says his premium kept climbing. It almost doubled between 2020 and 2024, before rising by nearly a quarter again over the past two years.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
-      "publishedAt": "Sat, 05 Dec 2026 19:00:33 GMT"
-    },
-    {
-      "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
-      "description": "State health department says resident died from ‘congenital measles’, passed from mother to infant during pregnancy Health officials in Indiana have reported the state’s first measles-related death connected to an ongoing outbreak there. In a statement issued on Friday, the Indiana department of health said that a resident of DeKalb county had died from “congenital measles, a measles infection passed from mother to infant during pregnancy”.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak",
-      "publishedAt": "Sat, 05 Dec 2026 18:58:52 GMT"
-    },
-    {
-      "title": "Hezbollah says it is launching political movement to defend its existence",
-      "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-      "sourceId": "bbc",
-      "sourceName": "BBC World",
-      "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 18:55:01 GMT"
-    },
-    {
-      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-      "description": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
-      "sourceId": "npr",
-      "sourceName": "NPR Top Stories",
-      "sourceUrl": "https://www.npr.org/",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-      "publishedAt": "Sat, 05 Dec 2026 13:25:34 -0500"
+      "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 17:18:08 GMT"
     }
   ],
   "sources": [
     {
-      "id": "bbc",
-      "name": "BBC World",
-      "siteUrl": "https://www.bbc.com/news/world"
-    },
-    {
-      "id": "ars",
-      "name": "Ars Technica",
-      "siteUrl": "https://arstechnica.com/"
-    },
-    {
       "id": "guardian",
       "name": "The Guardian World",
       "siteUrl": "https://www.theguardian.com/world"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC World",
+      "siteUrl": "https://www.bbc.com/news/world"
     }
   ],
   "theme": "sunprint",
-  "layout": "orbit",
-  "seed": "2026-12-05-4555da60",
-  "generatedAt": "2026-12-05T20:47:26.985Z"
+  "layout": "poster",
+  "seed": "2026-12-06-4555da61",
+  "generatedAt": "2026-12-06T20:49:10.606Z"
 }
