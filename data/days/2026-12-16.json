@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-16",
+  "localDateLabel": "Wednesday, December 16, 2026",
+  "summary": "Today’s pulse tracks Trump closes G20 summit saying Putin wants a deal, but Zelensky does not, Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20, and Why Europe’s protected areas are increasingly at risk of wildfire. Across BBC and Guardian, the strongest repeated signals are controllers, guardrails, and protected. In the background, Richard Coles, vicar and broadcaster – podcast and Doomsday for Doomsday: Critics pan Marvel's Avengers reunion keep the wider picture in motion.",
+  "headlines": [
+    {
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "description": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 05:53:15 GMT"
+    },
+    {
+      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+      "description": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami. “If they’re going to do guardrails, we’re going to do guardrails,” the US president told reporters at a press conference shortly before the dinner. “But if they’re not going to do guardrails, we can’t.”",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+      "publishedAt": "Wed, 16 Dec 2026 05:06:20 GMT"
+    },
+    {
+      "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
+      "description": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems disproportionately affected by wildfires in recent years. Nearly a third of the area that burned between 2020 and 2025 was inside Europe’s conservation areas, according to a Guardian analysis of wildfire data. That compares with 13% of the area burned between 2002 and 2006 that was inside a protected area.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+      "publishedAt": "Wed, 16 Dec 2026 05:00:30 GMT"
+    },
+    {
+      "title": "Richard Coles, vicar and broadcaster – podcast",
+      "description": "The Rev Richard Coles on his journey from pop stardom with the Communards to life in the church This week on Comfort Eating, Siobhán McSweeney is joined by the broadcaster and writer the Rev Richard Coles for a cup of sweet assam tea and a rather unusual snack of cheddar and salted peanuts. Before becoming one of Britain’s best-known vicars, Richard was a member of the Communards alongside Jimmy Somerville. The band scored a No 1 and became part of London’s vibrant music scene. He tells Siobhán about coming out at 16 and leaving school to find a life he could truly live.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/lifeandstyle/audio/2026/dec/16/richard-coles-vicar-and-broadcaster-podcast",
+      "publishedAt": "Wed, 16 Dec 2026 05:00:29 GMT"
+    },
+    {
+      "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+      "description": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 04:54:22 GMT"
+    },
+    {
+      "title": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
+      "description": "Workers left an hour early on the night an Air Canada jet smashed into a fire truck on the runway, killing both pilots Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia airport an hour early on the night that an Air Canada jet smashed into a fire truck crossing the runway, killing both pilots . The firings were announced in a memo on Tuesday by the US transportation department’s inspector general’s office, which said the two controllers “departed the facility before the end of their assigned shifts and were not present during the accident” on 22 March. The controllers have not been identified.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/16/laguardia-airport-controllers-fired-leaving-work-early-deadly-air-canada-crash",
+      "publishedAt": "Wed, 16 Dec 2026 04:16:25 GMT"
+    }
+  ],
+  "headlinePool": [
+    {
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "description": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 05:53:15 GMT"
+    },
+    {
+      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+      "description": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami. “If they’re going to do guardrails, we’re going to do guardrails,” the US president told reporters at a press conference shortly before the dinner. “But if they’re not going to do guardrails, we can’t.”",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+      "publishedAt": "Wed, 16 Dec 2026 05:06:20 GMT"
+    },
+    {
+      "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
+      "description": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems disproportionately affected by wildfires in recent years. Nearly a third of the area that burned between 2020 and 2025 was inside Europe’s conservation areas, according to a Guardian analysis of wildfire data. That compares with 13% of the area burned between 2002 and 2006 that was inside a protected area.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+      "publishedAt": "Wed, 16 Dec 2026 05:00:30 GMT"
+    },
+    {
+      "title": "Richard Coles, vicar and broadcaster – podcast",
+      "description": "The Rev Richard Coles on his journey from pop stardom with the Communards to life in the church This week on Comfort Eating, Siobhán McSweeney is joined by the broadcaster and writer the Rev Richard Coles for a cup of sweet assam tea and a rather unusual snack of cheddar and salted peanuts. Before becoming one of Britain’s best-known vicars, Richard was a member of the Communards alongside Jimmy Somerville. The band scored a No 1 and became part of London’s vibrant music scene. He tells Siobhán about coming out at 16 and leaving school to find a life he could truly live.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/lifeandstyle/audio/2026/dec/16/richard-coles-vicar-and-broadcaster-podcast",
+      "publishedAt": "Wed, 16 Dec 2026 05:00:29 GMT"
+    },
+    {
+      "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+      "description": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 04:54:22 GMT"
+    },
+    {
+      "title": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
+      "description": "Workers left an hour early on the night an Air Canada jet smashed into a fire truck on the runway, killing both pilots Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia airport an hour early on the night that an Air Canada jet smashed into a fire truck crossing the runway, killing both pilots . The firings were announced in a memo on Tuesday by the US transportation department’s inspector general’s office, which said the two controllers “departed the facility before the end of their assigned shifts and were not present during the accident” on 22 March. The controllers have not been identified.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/16/laguardia-airport-controllers-fired-leaving-work-early-deadly-air-canada-crash",
+      "publishedAt": "Wed, 16 Dec 2026 04:16:25 GMT"
+    },
+    {
+      "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+      "description": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take In a statement shared on their Instagram on Wednesday, the band said they were “deeply disappointed and frustrated” that a cover of Sweet Disposition by US instrumental guitarist Feeling Blew, which was not credited on Albanese’s social media post, had been used to soundtrack footage of his meeting with Altmanduring the G20 meeting in Miami earlier this week. Sign up for the fun stuff with our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+      "publishedAt": "Wed, 16 Dec 2026 03:54:28 GMT"
+    },
+    {
+      "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
+      "description": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "publishedAt": "Wed, 16 Dec 2026 02:59:30 GMT"
+    },
+    {
+      "title": "Supreme Court denies Washington teen&apos;s request to ban trans athletes in school sports",
+      "description": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity.",
+      "sourceId": "npr",
+      "sourceName": "NPR Top Stories",
+      "sourceUrl": "https://www.npr.org/",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+      "publishedAt": "Tue, 15 Dec 2026 21:03:40 -0500"
+    },
+    {
+      "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+      "description": "First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globe New Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper and cash to ensure they are prepared for a significant cyber-attack as part of the government’s first-ever advisory on cyber threats. The country’s central bank has also urged the public to set up a second account with a different bank in case an attack took financial institutions offline.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+      "publishedAt": "Wed, 16 Dec 2026 01:50:29 GMT"
+    },
+    {
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "description": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 01:44:27 GMT"
+    },
+    {
+      "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
+      "description": "As a child, Muffler was displaced by British nuclear testing at Maralinga. She began painting distinctive monochromatic paintings dedicated to healing Country in her seventies Kunmanara (Betty) Muffler, the Pitjantjatjara and Yankunytjatjara senior artist and ngangkari (traditional healer), has died aged 82. Sign up for our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
+      "publishedAt": "Wed, 16 Dec 2026 01:36:31 GMT"
+    },
+    {
+      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+      "description": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 00:25:42 GMT"
+    },
+    {
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+      "description": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 16 Dec 2026 00:23:55 GMT"
+    },
+    {
+      "title": "‘Officer Grinch’: California drivers warned against decorating cars with Christmas lights",
+      "description": "Highway patrol says festive displays can be mistaken for emergency vehicle lights, after a photo of a decorated van being pulled over sparked backlash online California drivers are getting pulled over for celebrating Christmas too hard this holiday season. The California Highway Patrol (CHP) issued a recent warning to motorists that they could get stopped by officers if they put festive lights on their vehicles, a winter tradition for some holiday-loving motorists in the region.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning",
+      "publishedAt": "Wed, 16 Dec 2026 00:15:35 GMT"
+    }
+  ],
+  "sources": [
+    {
+      "id": "bbc",
+      "name": "BBC World",
+      "siteUrl": "https://www.bbc.com/news/world"
+    },
+    {
+      "id": "guardian",
+      "name": "The Guardian World",
+      "siteUrl": "https://www.theguardian.com/world"
+    }
+  ],
+  "theme": "nocturne",
+  "layout": "ticker",
+  "seed": "2026-12-16-4555da80",
+  "generatedAt": "2026-12-16T06:02:41.339Z"
+}
