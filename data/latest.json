@@ -1,219 +1,214 @@
 {
-  "date": "2026-12-17",
-  "localDateLabel": "Thursday, December 17, 2026",
-  "summary": "Today’s pulse tracks Gazelle&#039;s Ultimate C380+: A eurobike meets Class 3, Nigeria hit by nationwide blackouts after power grid collapse, and Florida woman, 86, arrested 56 years after husband’s beheaded body found on country road. Across Ars Technica, BBC, and Guardian, the strongest repeated signals are years, epstein, and social. In the background, House overrides Trump’s veto of Epstein bill – live and How will Andy Burnham pay for his 10-year plan for Britain keep the wider picture in motion.",
+  "date": "2026-12-18",
+  "localDateLabel": "Friday, December 18, 2026",
+  "summary": "Today’s pulse tracks Indiana appeals court overturns 130-year sentence of man in teen murder case, Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live, and Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live. Across Guardian and Ars Technica, the strongest repeated signals are court, mangione, and miliband. In the background, A new era of meaner, stealthier payment card skimming attacks is dawning and Canada’s top court cites racial profiling in forbidding arbitrary police stops keep the wider picture in motion.",
   "headlines": [
     {
-      "title": "Gazelle&#039;s Ultimate C380+: A eurobike meets Class 3",
-      "description": "Is it worth putting some extra power into a standard commuter bike package?",
+      "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
+      "description": "Court overturns murder conviction and orders a new trial for Richard Allen who was accused of killing two teen girls An appeals court in Indiana on Friday overturned the murder conviction and ordered a new trial for a man in an infamous case in the state who was sentenced two years ago to 130 years in prison for killing two teenage girls. The Indiana court of appeals issued a majority ruling from the three-judge bench concluding that Richard Allen did not receive a fair trial. The court found that his confessions were improperly admitted in the case and also that vital defense evidence was excluded.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
+      "publishedAt": "Fri, 18 Dec 2026 17:34:43 GMT"
+    },
+    {
+      "title": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
+      "description": "Survivors have begun applications to force the Department of Justice to release more files related to the disgraced financier and sex offender The committee added in its report that it could not determine the source of the funds.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+      "publishedAt": "Fri, 18 Dec 2026 17:32:57 GMT"
+    },
+    {
+      "title": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
+      "description": "Prosecutors want judge Margaret Garnett to impose a life sentence after Mangione pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+      "publishedAt": "Fri, 18 Dec 2026 17:30:04 GMT"
+    },
+    {
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "description": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
       "sourceId": "ars",
       "sourceName": "Ars Technica",
       "sourceUrl": "https://arstechnica.com/",
-      "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
-      "publishedAt": "Thu, 17 Dec 2026 17:57:09 +0000"
+      "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "publishedAt": "Fri, 18 Dec 2026 17:23:52 +0000"
     },
     {
-      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-      "description": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
-      "sourceId": "bbc",
-      "sourceName": "BBC World",
-      "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 17:46:04 GMT"
-    },
-    {
-      "title": "Florida woman, 86, arrested 56 years after husband’s beheaded body found on country road",
-      "description": "Clyde Coppage’s body was found in a New York snow drift in 1970 with no head, no hands and an X carved into its chest An 86-year-old Florida woman has been charged with murdering her husband more than 50 years after his body was found in upstate New York with no head, no hands and an X carved into his chest. Authorities arrested Darleen Allen at her home in Chiefland, Florida, earlier in December and charged her with second degree murder in the death of Clyde Coppage.",
+      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+      "description": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: officers could stop vehicles without having to establish grounds for doing so, and the law provided no criteria to guide their decisions about whom to stop.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/17/florida-woman-arrested-50-year-old-murder",
-      "publishedAt": "Thu, 17 Dec 2026 17:44:45 GMT"
+      "link": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+      "publishedAt": "Fri, 18 Dec 2026 17:18:16 GMT"
     },
     {
-      "title": "House overrides Trump’s veto of Epstein bill – live",
-      "description": "The move, rebuking the president, sends the measure to the Senate; if the bill passes in both chambers it will become law despite Trump’s veto Full report: House votes to override Trump’s veto of Epstein Files Transparency Act That will be followed by the vote which is scheduled for 10.15am . Under Article 1, Section 7 of the US constitution, Congress can override the president’s veto with a two-thirds vote in both chambers. For 4 years, the Biden Administration did NOTHING on Epstein, primarily because his friends were all Democrats. On the other hand, for the Last 2 years, the DOJ was consumed with Epstein, releasing millions of pages of documents, all on display, and easy to view. The DOJ will again be consumed if my rather courageous VETO of this completely Unconstitutional Bill is overturned - And I will VETO again and again if it is resubmitted. I wanted to hear the alleged victims testify, under oath, but sadly, they refused to do so. Everyone thought that was the end of this years long saga. But apparently, it wasn’t. Our Country has many other things to do, and many crimes to fight.",
+      "title": "Miliband warns US against renewing hostilities against Iran",
+      "description": "Foreign secretary underlined impact of Iran conflict on cost of living during meeting of EU and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, said Ed Miliband, the UK foreign secretary, on Friday in an attempt to send a clear warning to the US that renewed military hostilities will not be welcomed. Speaking at a meeting of eight foreign ministers in Berlin, Miliband underlined the continuing impact of the war on the cost of living in the UK, but also said Iran must not acquire a nuclear bomb and that freedom of navigation must be restored in the strait of Hormuz. In remarks that contrast with Donald Trump’s claim that the economic impact of the war is effectively over, Miliband said: “People in Britain and across the world are paying higher energy bills as a result of the continuing Iran conflict.”",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-      "publishedAt": "Thu, 17 Dec 2026 17:40:45 GMT"
-    },
-    {
-      "title": "How will Andy Burnham pay for his 10-year plan for Britain?",
-      "description": "While the prime minister has costed some measures, such as increasing council house building, headroom for higher public spending is very limited",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
-      "publishedAt": "Thu, 17 Dec 2026 17:39:14 GMT"
-    },
-    {
-      "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
-      "description": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker for a decade, she says. For me, social care is so much more than a job. It’s about compassion, dignity, making sure everyone has a voice. I was particularly moved when the prime minister spoke about his late father experience with dementia because behind every person we care for is a lifetime of experience, relationships and achievements. The people we support have been doctors, nurses, teachers, parents and so much more. A diagnosis should never take away someone’s identity, dignity or value. For far too long, social care has been overlooked and we have been treated as a poor relation to the NHS. This is why we need change. And it’s not all about pay. It’s about terms and conditions, respect for our profession and being recognised across the whole of the social care workforce.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-      "publishedAt": "Thu, 17 Dec 2026 17:33:30 GMT"
+      "link": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+      "publishedAt": "Fri, 18 Dec 2026 17:17:44 GMT"
     }
   ],
   "headlinePool": [
     {
-      "title": "Gazelle&#039;s Ultimate C380+: A eurobike meets Class 3",
-      "description": "Is it worth putting some extra power into a standard commuter bike package?",
+      "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
+      "description": "Court overturns murder conviction and orders a new trial for Richard Allen who was accused of killing two teen girls An appeals court in Indiana on Friday overturned the murder conviction and ordered a new trial for a man in an infamous case in the state who was sentenced two years ago to 130 years in prison for killing two teenage girls. The Indiana court of appeals issued a majority ruling from the three-judge bench concluding that Richard Allen did not receive a fair trial. The court found that his confessions were improperly admitted in the case and also that vital defense evidence was excluded.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
+      "publishedAt": "Fri, 18 Dec 2026 17:34:43 GMT"
+    },
+    {
+      "title": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
+      "description": "Survivors have begun applications to force the Department of Justice to release more files related to the disgraced financier and sex offender The committee added in its report that it could not determine the source of the funds.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+      "publishedAt": "Fri, 18 Dec 2026 17:32:57 GMT"
+    },
+    {
+      "title": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
+      "description": "Prosecutors want judge Margaret Garnett to impose a life sentence after Mangione pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+      "publishedAt": "Fri, 18 Dec 2026 17:30:04 GMT"
+    },
+    {
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "description": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
       "sourceId": "ars",
       "sourceName": "Ars Technica",
       "sourceUrl": "https://arstechnica.com/",
-      "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
-      "publishedAt": "Thu, 17 Dec 2026 17:57:09 +0000"
+      "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "publishedAt": "Fri, 18 Dec 2026 17:23:52 +0000"
     },
     {
-      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-      "description": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
-      "sourceId": "bbc",
-      "sourceName": "BBC World",
-      "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 17:46:04 GMT"
-    },
-    {
-      "title": "Florida woman, 86, arrested 56 years after husband’s beheaded body found on country road",
-      "description": "Clyde Coppage’s body was found in a New York snow drift in 1970 with no head, no hands and an X carved into its chest An 86-year-old Florida woman has been charged with murdering her husband more than 50 years after his body was found in upstate New York with no head, no hands and an X carved into his chest. Authorities arrested Darleen Allen at her home in Chiefland, Florida, earlier in December and charged her with second degree murder in the death of Clyde Coppage.",
+      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+      "description": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: officers could stop vehicles without having to establish grounds for doing so, and the law provided no criteria to guide their decisions about whom to stop.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/17/florida-woman-arrested-50-year-old-murder",
-      "publishedAt": "Thu, 17 Dec 2026 17:44:45 GMT"
+      "link": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+      "publishedAt": "Fri, 18 Dec 2026 17:18:16 GMT"
     },
     {
-      "title": "House overrides Trump’s veto of Epstein bill – live",
-      "description": "The move, rebuking the president, sends the measure to the Senate; if the bill passes in both chambers it will become law despite Trump’s veto Full report: House votes to override Trump’s veto of Epstein Files Transparency Act That will be followed by the vote which is scheduled for 10.15am . Under Article 1, Section 7 of the US constitution, Congress can override the president’s veto with a two-thirds vote in both chambers. For 4 years, the Biden Administration did NOTHING on Epstein, primarily because his friends were all Democrats. On the other hand, for the Last 2 years, the DOJ was consumed with Epstein, releasing millions of pages of documents, all on display, and easy to view. The DOJ will again be consumed if my rather courageous VETO of this completely Unconstitutional Bill is overturned - And I will VETO again and again if it is resubmitted. I wanted to hear the alleged victims testify, under oath, but sadly, they refused to do so. Everyone thought that was the end of this years long saga. But apparently, it wasn’t. Our Country has many other things to do, and many crimes to fight.",
+      "title": "Miliband warns US against renewing hostilities against Iran",
+      "description": "Foreign secretary underlined impact of Iran conflict on cost of living during meeting of EU and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, said Ed Miliband, the UK foreign secretary, on Friday in an attempt to send a clear warning to the US that renewed military hostilities will not be welcomed. Speaking at a meeting of eight foreign ministers in Berlin, Miliband underlined the continuing impact of the war on the cost of living in the UK, but also said Iran must not acquire a nuclear bomb and that freedom of navigation must be restored in the strait of Hormuz. In remarks that contrast with Donald Trump’s claim that the economic impact of the war is effectively over, Miliband said: “People in Britain and across the world are paying higher energy bills as a result of the continuing Iran conflict.”",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-      "publishedAt": "Thu, 17 Dec 2026 17:40:45 GMT"
+      "link": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+      "publishedAt": "Fri, 18 Dec 2026 17:17:44 GMT"
     },
     {
-      "title": "How will Andy Burnham pay for his 10-year plan for Britain?",
-      "description": "While the prime minister has costed some measures, such as increasing council house building, headroom for higher public spending is very limited",
+      "title": "‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers",
+      "description": "Exclusive: Former chancellor says there is ‘no alternative’ as transport minister ponders whether project represents value for money Rachel Reeves has urged ministers to “get on with” delivering the £5bn Leeds tram, and expressed frustration at a Whitehall review that criticised its handling by local leaders. The former chancellor said there was “no alternative” to a tram network for the West Yorkshire city, as ministers weigh up whether the project represents value for money.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
-      "publishedAt": "Thu, 17 Dec 2026 17:39:14 GMT"
+      "link": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves",
+      "publishedAt": "Fri, 18 Dec 2026 17:15:12 GMT"
     },
     {
-      "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
-      "description": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker for a decade, she says. For me, social care is so much more than a job. It’s about compassion, dignity, making sure everyone has a voice. I was particularly moved when the prime minister spoke about his late father experience with dementia because behind every person we care for is a lifetime of experience, relationships and achievements. The people we support have been doctors, nurses, teachers, parents and so much more. A diagnosis should never take away someone’s identity, dignity or value. For far too long, social care has been overlooked and we have been treated as a poor relation to the NHS. This is why we need change. And it’s not all about pay. It’s about terms and conditions, respect for our profession and being recognised across the whole of the social care workforce.",
+      "title": "Luigi Mangione appears in Manhattan federal court for sentencing",
+      "description": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024 Luigi Mangione sentencing – live Luigi Mangione appeared in the federal courtroom in Manhattan on Friday ahead of his sentencing in the killing in New York of the US health insurance giant UnitedHealthcare’s CEO, Brian Thompson. Witness impact statements will be heard, including from members of Thompson’s family, and lawyers for the prosecution and defense will address the court. Mangione has been given permission to wear ordinary clothes in court, not prison uniform, in a special concession because he still faces a jury trial on state charges related to the killing.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-      "publishedAt": "Thu, 17 Dec 2026 17:33:30 GMT"
+      "link": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+      "publishedAt": "Fri, 18 Dec 2026 17:05:45 GMT"
     },
     {
-      "title": "Trump fires deputy US ambassador to UN after he reportedly grew frustrated with her",
-      "description": "Tammy Bruce ousted amid reports that her relationship with Trump officials had been strained over the last year Tammy Bruce , the deputy US ambassador to the United Nations, has been fired after reports that Donald Trump had grown frustrated with her. “Yesterday was my last day serving in the Trump administration,” Bruce wrote in a social media post announcement on Thursday. “And soon, on my own terms, I’ll tell my story.”",
+      "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+      "description": "Prime minister points finger at predecessor and promises his government will crack down on the violence Israel’s prime minister, Gadi Eisenkot, has warned that the country’s far-right opposition is inciting racist violence for political gain, after days of attacks on Palestinian citizens including a bus driver and municipal landscape gardeners. In the week since Eisenkot took power, anti-government protests have escalated repeatedly into mob assaults, by crowds chanting “Death to Arabs”, “May their villages burn” and other far-right slogans.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/17/tammy-bruce-fired-deputy-un-ambassador",
-      "publishedAt": "Thu, 17 Dec 2026 17:32:22 GMT"
+      "link": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+      "publishedAt": "Fri, 18 Dec 2026 17:00:44 GMT"
     },
     {
-      "title": "‘Rare and exciting’: orcas spotted off the coast of Wales",
-      "description": "Marine experts believe killer whales travelled from waters off Spain and Portugal in pursuit of bluefin tuna Killer whales have been spotted off the coast of north Wales twice in the space of a week in “rare and exciting” sightings, a marine wildlife charity has said. Shaun Trenholme Williams, a fisher, filmed two orcas 16 nautical miles off Bardsey Island, at the tip of the Llŷn peninsula, on 4 December. On 11 December, another fisher, Arthur Jones, captured footage of five or six of the apex predators much closer to shore, near the town of Pwllheli.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/environment/2026/dec/17/rare-and-exciting-orcas-spotted-off-the-coast-of-wales",
-      "publishedAt": "Thu, 17 Dec 2026 17:25:29 GMT"
-    },
-    {
-      "title": "Caution: That typeface could be hazardous to your driving",
-      "description": "One ISO15008 typeface increased errors by 18 percent compared to another.",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "description": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
       "sourceId": "ars",
       "sourceName": "Ars Technica",
       "sourceUrl": "https://arstechnica.com/",
-      "link": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
-      "publishedAt": "Thu, 17 Dec 2026 17:03:13 +0000"
+      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "publishedAt": "Fri, 18 Dec 2026 17:00:22 +0000"
     },
     {
-      "title": "US House votes to override Trump’s veto of Epstein bill in bid to make it law without his approval",
-      "description": "Trump had vowed to try to repeatedly block Epstein Files Transparency Act II, but there’s no mechanism by which he can do this US politics live – latest updates Lawmakers in the US House of Representatives have voted to override Donald Trump’s last-minute veto of a bill compelling the release of additional files related to the late convicted sex offender Jeffrey Epstein. Trump’s veto, issued late on Wednesday night, sparked bipartisan criticism, with lawmakers from both parties urging US Congress to vote to override it. The bill would require the Department of Justice to release more documents related to its investigations into Epstein.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
-      "publishedAt": "Thu, 17 Dec 2026 17:02:28 GMT"
-    },
-    {
-      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-      "description": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
+      "title": "Edible \"battery noodles\" used to power implants",
+      "description": "A biodegradable battery noodle can link up with devices in the digestive tract.",
       "sourceId": "ars",
       "sourceName": "Ars Technica",
       "sourceUrl": "https://arstechnica.com/",
-      "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-      "publishedAt": "Thu, 17 Dec 2026 16:51:38 +0000"
+      "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+      "publishedAt": "Fri, 18 Dec 2026 17:00:17 +0000"
     },
     {
-      "title": "Paul Ince charged with assaulting a police officer and motoring offences",
-      "description": "Former England captain arrested early on Wednesday 59-year-old bailed to appear in court on 15 February The former England captain Paul Ince has been charged with assaulting a police officer and motoring offences. Ince is due to appear in court in February after officers stopped a car in the early hours of Wednesday, a spokesperson for Merseyside police said. Ince, 59, is charged with failing to provide a specimen, failing to stop, exceeding a 30mph speed limit, assaulting a police constable and resisting arrest.",
+      "title": "Ranulph Fiennes’s wife has lasting power of attorney suspended",
+      "description": "Judge says concerns raised by family and friends over 82-year-old explorer’s wellbeing justify further investigation The wife of Sir Ranulph Fiennes has had her lasting power of attorney over him suspended by a judge, amid concerns that family and friends have been blocked from seeing the explorer. The judge, Stephen Cobb, said on Friday that the concerns raised about the care of Fiennes, 82, were “sufficiently substantial to justify further investigation and interim protection”.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences",
-      "publishedAt": "Thu, 17 Dec 2026 16:47:36 GMT"
+      "link": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended",
+      "publishedAt": "Fri, 18 Dec 2026 16:58:07 GMT"
     },
     {
-      "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
-      "description": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company. The opposition leader called the penalty a “slap on the wrist”. On Wednesday, the conflict of interest and ethics commissioner, Konrad von Finckenstein, said his office had levied the penalty against the prime minister over a decades-long relationship with the chief executive of Telesat, Dan Goldberg.",
+      "title": "US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk",
+      "description": "Farm, Food, and National Security Act is one of Congress’s last actions before Democrats take control in new year The US Senate passed a multibillion-dollar farm bill to aid farmers who have been suffering economic losses for several years due to global conflicts, the climate crisis, rising inflation and Donald Trump’s tariff policy . In one of its final legislative acts before the new Democratic-majority Congress takes office, the Senate voted 88-9 to send the bill, already passed by the House , to Trump’s desk.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
-      "publishedAt": "Thu, 17 Dec 2026 16:38:44 GMT"
+      "link": "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill",
+      "publishedAt": "Fri, 18 Dec 2026 16:45:20 GMT"
     },
     {
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-      "sourceId": "bbc",
-      "sourceName": "BBC World",
-      "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 17 Dec 2026 16:38:34 GMT"
-    },
-    {
-      "title": "Suspected Chinese spy expected to be indicted over Nvidia scandal, Lutnick says",
-      "description": "US commerce secretary accused of boosting Nvidia at contentious hearing before Senate banking committee Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, told senators on Thursday that he expected Alice Huang, the Chinese executive at the center of the Nvidia investigation, to be indicted soon. Lutnick said that chips are always being smuggled to China and that he believed Megaspeed is a “smuggler”.",
+      "title": "‘I sent 10-year plan to the king in advance,’ says Burnham – UK politics live",
+      "description": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Zack Polanksi said the king made a “huge mistake” in responding to Burnhham’s plans for reform to the House of Lords. Polanski said earlier that he supported the plan but that he also wanted to see electoral reform in the Commons. To have an unelected monarch wade into this conversation in the way that he has, I think, demonstrates why we need more democracy in this country. We need to make sure that the people who speak for us are representative and are elected. I think the king’s made a huge mistake. I think it’s a massive overreach.” The Lord speaker should perhaps be a little more careful there. They’ve got some fantastic people in the House of Lords who do a great job in scrutinising and amending and finessing government legislation.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-      "publishedAt": "Thu, 17 Dec 2026 16:36:45 GMT"
+      "link": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+      "publishedAt": "Fri, 18 Dec 2026 16:39:20 GMT"
+    },
+    {
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "description": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "sourceId": "ars",
+      "sourceName": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/",
+      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "publishedAt": "Fri, 18 Dec 2026 16:33:45 +0000"
     }
   ],
   "sources": [
     {
-      "id": "ars",
-      "name": "Ars Technica",
-      "siteUrl": "https://arstechnica.com/"
-    },
-    {
-      "id": "bbc",
-      "name": "BBC World",
-      "siteUrl": "https://www.bbc.com/news/world"
-    },
-    {
       "id": "guardian",
       "name": "The Guardian World",
       "siteUrl": "https://www.theguardian.com/world"
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "siteUrl": "https://arstechnica.com/"
     }
   ],
   "theme": "nocturne",
-  "layout": "orbit",
-  "seed": "2026-12-17-4555da81",
-  "generatedAt": "2026-12-17T17:59:38.912Z"
+  "layout": "poster",
+  "seed": "2026-12-18-4555da82",
+  "generatedAt": "2026-12-18T17:47:57.163Z"
 }
