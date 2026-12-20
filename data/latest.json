@@ -1,214 +1,219 @@
 {
-  "date": "2026-12-19",
-  "localDateLabel": "Saturday, December 19, 2026",
-  "summary": "Today’s pulse tracks ‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’, California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case, and Romania accuses Russia of attacking three cargo ships in Nato country's waters. Across Guardian and BBC, the strongest repeated signals are church, state, and administration. In the background, Rubio says Somali refugees in US without permanent residence status can be deported and Ukraine says it has identified suspect in Kyiv car bomb that killed senior general keep the wider picture in motion.",
+  "date": "2026-12-20",
+  "localDateLabel": "Sunday, December 20, 2026",
+  "summary": "Today’s pulse tracks First Lady Melania Trump calls Republican's Epstein allegations 'lies', Trying to reach a goal? Make a breakthrough this year with our newsletter, and Hezbollah supporters protest in Beirut amid stand-off with Lebanese government. Across BBC, NPR, and Guardian, the strongest repeated signals are fiennes, trump, and protest. In the background, Trump says US report on election fraud and foreign interference submitted and Tens of thousands of Hezbollah supporters stage mass protest in central Beirut keep the wider picture in motion.",
   "headlines": [
     {
-      "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-      "description": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations. Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that can direct autonomous attacks. One such product, Artex, deploys systems that carry out tasks without human intervention, and is wreaking havoc with scores of organisations.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-      "publishedAt": "Sat, 19 Dec 2026 17:00:41 GMT"
-    },
-    {
-      "title": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
-      "description": "Matthew Louis Wirgler allegedly rented opulent home and bought multiple cars while parishioners lived in poverty Federal prosecutors charged a church leader who called himself “New Age Moses” in a $3.3m wire fraud case on Friday, alleging that he spent congregant and donor money on personal expenses, including a $15,000 monthly rent, Tesla vehicles, concert tickets, Las Vegas hotel rooms and expensive restaurants. Matthew Louis Wirgler, 55, is accused of pressuring congregants to donate and live in poverty while he lived large. Wirgler currently leads a church in Huntington Beach, California, variously called “San Francisco International Church”, “Elevate Church”, “AWSOM Church”, “Join the Mission” and “Journey OC”, according to the US attorney’s office .",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
-      "publishedAt": "Sat, 19 Dec 2026 16:50:19 GMT"
-    },
-    {
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 19 Dec 2026 16:20:25 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 17:12:28 GMT"
     },
     {
-      "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
-      "description": "Secretary of state claimed they posed a national security threat, which allows DHS to begin removal proceedings The US secretary of state, Marco Rubio, has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported. The state department said Rubio made the decision on Friday and it would allow the Department of Homeland Security to begin removal proceedings for all Somali refugees who have not become lawful permanent residents.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
-      "publishedAt": "Sat, 19 Dec 2026 16:16:45 GMT"
+      "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
+      "description": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit&apos;s Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+      "sourceId": "npr",
+      "sourceName": "NPR Top Stories",
+      "sourceUrl": "https://www.npr.org/",
+      "link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+      "publishedAt": "Sun, 20 Dec 2026 12:02:00 -0500"
     },
     {
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 19 Dec 2026 15:59:59 GMT"
+      "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 16:23:27 GMT"
     },
     {
-      "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
-      "description": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported ⁠on Friday, citing ⁠state department documents. A ​state department spokesperson told Reuters the administration had moved ahead with notifying Congress of 13 arms sales cases, totaling $7.775bn, ⁠to four countries.",
+      "title": "Trump says US report on election fraud and foreign interference submitted",
+      "description": "Trump says report ‘will be declassified at ​the ​appropriate ⁠time’ without giving further ⁠details Donald Trump said ⁠on Sunday that ⁠a ​report on election fraud ⁠and foreign election interference had ⁠been submitted ​in ‌a ‌timely manner. “It is ‌both comprehensive and highly accurate and, it is also, at ‌this moment, temporarily classified, ​but will be declassified at the appropriate ⁠time,” the president ​added in ​a ​Truth Social post, ​without ‌giving further ​details.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
-      "publishedAt": "Sat, 19 Dec 2026 15:55:16 GMT"
+      "link": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+      "publishedAt": "Sun, 20 Dec 2026 16:10:12 GMT"
+    },
+    {
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 15:59:49 GMT"
+    },
+    {
+      "title": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
+      "description": "Alex Millington-Cotes says court case against his mother, Fiennes’ wife, was unfortunate but necessary Ranulph Fiennes’ stepson has called for the system of power of attorney to be overhauled, after a court suspended Fiennes’ wife’s lasting power of attorney (LPA) over the 82-year-old explorer. Alex Millington-Cotes was one of four of Fiennes’ relatives who applied to the court of protection this month over claims that the adventurer’s wife, Louise Millington-Cotes, had not been exercising her LPA over him appropriately.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
+      "publishedAt": "Sun, 20 Dec 2026 15:57:53 GMT"
     }
   ],
   "headlinePool": [
     {
-      "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-      "description": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations. Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that can direct autonomous attacks. One such product, Artex, deploys systems that carry out tasks without human intervention, and is wreaking havoc with scores of organisations.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-      "publishedAt": "Sat, 19 Dec 2026 17:00:41 GMT"
-    },
-    {
-      "title": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
-      "description": "Matthew Louis Wirgler allegedly rented opulent home and bought multiple cars while parishioners lived in poverty Federal prosecutors charged a church leader who called himself “New Age Moses” in a $3.3m wire fraud case on Friday, alleging that he spent congregant and donor money on personal expenses, including a $15,000 monthly rent, Tesla vehicles, concert tickets, Las Vegas hotel rooms and expensive restaurants. Matthew Louis Wirgler, 55, is accused of pressuring congregants to donate and live in poverty while he lived large. Wirgler currently leads a church in Huntington Beach, California, variously called “San Francisco International Church”, “Elevate Church”, “AWSOM Church”, “Join the Mission” and “Journey OC”, according to the US attorney’s office .",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
-      "publishedAt": "Sat, 19 Dec 2026 16:50:19 GMT"
-    },
-    {
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 19 Dec 2026 16:20:25 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 17:12:28 GMT"
     },
     {
-      "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
-      "description": "Secretary of state claimed they posed a national security threat, which allows DHS to begin removal proceedings The US secretary of state, Marco Rubio, has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported. The state department said Rubio made the decision on Friday and it would allow the Department of Homeland Security to begin removal proceedings for all Somali refugees who have not become lawful permanent residents.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
-      "publishedAt": "Sat, 19 Dec 2026 16:16:45 GMT"
+      "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
+      "description": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit&apos;s Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+      "sourceId": "npr",
+      "sourceName": "NPR Top Stories",
+      "sourceUrl": "https://www.npr.org/",
+      "link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+      "publishedAt": "Sun, 20 Dec 2026 12:02:00 -0500"
     },
     {
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 19 Dec 2026 15:59:59 GMT"
+      "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 16:23:27 GMT"
     },
     {
-      "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
-      "description": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported ⁠on Friday, citing ⁠state department documents. A ​state department spokesperson told Reuters the administration had moved ahead with notifying Congress of 13 arms sales cases, totaling $7.775bn, ⁠to four countries.",
+      "title": "Trump says US report on election fraud and foreign interference submitted",
+      "description": "Trump says report ‘will be declassified at ​the ​appropriate ⁠time’ without giving further ⁠details Donald Trump said ⁠on Sunday that ⁠a ​report on election fraud ⁠and foreign election interference had ⁠been submitted ​in ‌a ‌timely manner. “It is ‌both comprehensive and highly accurate and, it is also, at ‌this moment, temporarily classified, ​but will be declassified at the appropriate ⁠time,” the president ​added in ​a ​Truth Social post, ​without ‌giving further ​details.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
-      "publishedAt": "Sat, 19 Dec 2026 15:55:16 GMT"
+      "link": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+      "publishedAt": "Sun, 20 Dec 2026 16:10:12 GMT"
     },
     {
-      "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
-      "description": "Former military chief Valerii Zaluzhnyi shown to be President Zelenskyy’s main political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK. Zaluzhnyi, 53, took up the diplomatic role in 2024 after he was dismissed from his post as Ukraine’s top military commander by the president, Volodymyr Zelenskyy.",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 15:59:49 GMT"
+    },
+    {
+      "title": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
+      "description": "Alex Millington-Cotes says court case against his mother, Fiennes’ wife, was unfortunate but necessary Ranulph Fiennes’ stepson has called for the system of power of attorney to be overhauled, after a court suspended Fiennes’ wife’s lasting power of attorney (LPA) over the 82-year-old explorer. Alex Millington-Cotes was one of four of Fiennes’ relatives who applied to the court of protection this month over claims that the adventurer’s wife, Louise Millington-Cotes, had not been exercising her LPA over him appropriately.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
-      "publishedAt": "Sat, 19 Dec 2026 15:44:06 GMT"
+      "link": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
+      "publishedAt": "Sun, 20 Dec 2026 15:57:53 GMT"
     },
     {
-      "title": "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say",
-      "description": "Allesha De’One Young charged with murder after allegedly shooting dead two girls involved in fight with her children An Ohio woman accused of fatally shooting two girls involved in a fight with her daughter struck one in the back as she fled the scene, prosecutors said on Friday. Allesha De’One Young, 37, was indicted by a grand jury in Columbus, Ohio, on counts that include aggravated murder, murder and felonious assault in a shooting near a Columbus elementary school on 8 December.",
+      "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+      "description": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. Police responded by deploying water cannon, mounted officers and stun grenades to break up and dispel rioters. Ibrahim Amash: The resident of Jisr az-Zarqa said his armed attackers beat him, shouted racist slogans and extensively damaged his car, and despite his calls for help, police only arrived after considerable delay. They also refused to register his complaint after he was discharged from hospital. Nouran Farra was with her husband and two children in their car when they were surrounded by attacker who identified her by her hijab. “The attackers surrounded their car, attempted to open its doors and shouted racist slogans. When a bystander urged them to stop because young children were inside, they responded: ‘They’re Arabs’ children, let them die too’, the NGO says.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting",
-      "publishedAt": "Sat, 19 Dec 2026 15:30:15 GMT"
+      "link": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "publishedAt": "Sun, 20 Dec 2026 15:52:00 GMT"
     },
     {
-      "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
-      "description": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flame-thrower on two security guards in Nottingham has been jailed for eight years. James Bexton blasted flames at staff who challenged him while he was stealing items at a Co-op and a Tesco Express in the city. The 47-year-old used a lighter and an aerosol can to create the improvised flame-thrower, police said. Both incidents were captured on CCTV footage. Neither security guard suffered serious physical harm.",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 15:50:30 GMT"
+    },
+    {
+      "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+      "description": "Carmaker says some I-Pace models now require software update cutting maximum capacity to 90% due to ‘thermal overload’ risk Thousands of Jaguar owners are being stopped from fully charging their electric cars because of fears that the battery could catch fire. Owners of some types of Jaguar Land Rover’s top-selling I-Pace have been told they need a software update that will reduce the maximum charge of the battery to 90% of its capacity.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
-      "publishedAt": "Sat, 19 Dec 2026 15:19:00 GMT"
+      "link": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+      "publishedAt": "Sun, 20 Dec 2026 15:33:54 GMT"
     },
     {
-      "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
-      "description": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme • You’re getting your life back’: success stories from alcohol addiction scheme Dependent drinkers in England will be offered a “game-changing” new way of treating alcohol addiction in an NHS trial where they will be remotely monitored at home instead of spending weeks in rehabilitation. The £2m study, which is about to launch, will examine if that approach helps people who drink dangerously large amounts of alcohol to dramatically reduce their consumption or quit altogether.",
+      "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
+      "description": "Stevens infuriated fellow Democrats by endorsing Republican Michigan Senate nominee over Abdul El-Sayed Haley Stevens would consider working for Donald Trump’s administration despite insisting that she is a Democrat and the president’s being a Republican, the outgoing Michigan congresswoman said in a new interview. “If I can make a difference, if I’m called and asked – I’m going to weigh it out,” Stevens told the cable network NewsNation in a conversation aired on Saturday night, weeks after infuriating her fellow Democrats by endorsing Republican Michigan Senate nominee Mike Rogers over her party’s victorious progressive candidate, Abdul El-Sayed .",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
-      "publishedAt": "Sat, 19 Dec 2026 15:00:40 GMT"
+      "link": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
+      "publishedAt": "Sun, 20 Dec 2026 15:33:41 GMT"
     },
     {
-      "title": "‘Catastrophe’: why the BBC funding row gripped the UK",
-      "description": "That the prime minister would take time out from matters of war and peace to focus on the public broadcaster is testament to a divisive British obsession “Burnham’s Biggest Cock-up,” screamed the front-page headline of the Sun, one of Britain’s top-selling tabloid newspapers, while spelling out the letters BBC and referencing the latest row embroiling the prime minister over the thorny question of how to fund the UK’s main public broadcaster. The splash headline of the Daily Mail, arguably the voice of middle England anxiety, was similarly damning about what it described as “Burnham’s BBC poll tax catastrophe”. The Daily Telegraph, commonly regarded as the in-house newspaper of the Conservative party, chose to offer reassurance to its right-of-centre readers at this moment of national peril. It reported that Kemi Badenoch, the Conservative leader, would reverse the change if she were to take power. The Guardian’s front-page news story took quite a different tack. “ Fears BBC may not be better off with levy ,” it reported with due concern.",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 20 Dec 2026 15:29:13 GMT"
+    },
+    {
+      "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+      "description": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in Europe strongly indicated that Moscow was seeking to aggressively heighten tensions in order to erode the continent’s support for Kyiv. The attack, reportedly involving about 200 drones and rockets, brought train traffic on the bridge to a halt, according to Sergey Aksyonov, the region’s Moscow-installed leader.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/media/2026/dec/19/why-the-bbc-funding-row-gripped-the-uk-burnham",
-      "publishedAt": "Sat, 19 Dec 2026 15:00:39 GMT"
+      "link": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+      "publishedAt": "Sun, 20 Dec 2026 15:28:15 GMT"
     },
     {
-      "title": "Three die in Derry house fire",
-      "description": "Two others receiving hospital treatment for smoke inhalation from blaze attended by more than 30 firefighters Three people have died after a house fire broke out in the Creggan area of Derry. At the height of the blaze in the early hours of Saturday, six fire engines and more than 30 firefighters attended the scene. Police said three adults had died and two more were being treated in hospital for smoke inhalation.",
+      "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+      "description": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
+      "sourceId": "npr",
+      "sourceName": "NPR Top Stories",
+      "sourceUrl": "https://www.npr.org/",
+      "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+      "publishedAt": "Sun, 20 Dec 2026 10:23:20 -0500"
+    },
+    {
+      "title": "Christmas Day temperatures in UK could hit 15C, says Met Office",
+      "description": "Forecasters rule out white Christmas as they predict one of the warmest on record Britain is on track for one of its warmest Christmas Days on record, with the Met Office predicting that temperatures could reach 15C. A white Christmas has been ruled out by forecasters, who said conditions would be “exceptionally mild”.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
-      "publishedAt": "Sat, 19 Dec 2026 14:48:23 GMT"
+      "link": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+      "publishedAt": "Sun, 20 Dec 2026 14:49:43 GMT"
     },
     {
-      "title": "Refugee in Hull filmed being kicked in face launches legal challenge after police shut case",
-      "description": "Mustafa Yagoub Bashara was knocked unconscious by a white man in filmed attack Warning: this article contains graphic content that some people may find upsetting A Sudanese refugee who was kicked in the face by a white man and knocked unconscious has vowed to seek justice after police closed an investigation into the assault. Mustafa Yagoub Bashara, 28, a college student and delivery driver, left his home in Hull on 1 September to call his family. He was lying on the grass speaking on his phone when the white man started verbally abusing him, filming him and accusing him of looking at children in a play area of the park and “looking like a dodgy pervert”.",
+      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+      "description": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on Sunday at a cabinet meeting, during which he also urged the opposition to “act responsibly”.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case",
-      "publishedAt": "Sat, 19 Dec 2026 14:00:39 GMT"
-    },
-    {
-      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
-      "description": "Elliot Callender, 22, said the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender had been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a wheelchair, wearing a black snowsuit with his long golden curls flowing out from under a striped handkerchief. Next to him a sign read: “Hunger strike: day 25.” His spot is directly in front of Anthropic’s headquarters – a glittery skyscraper a stone’s throw from offices for Google, Meta, Salesforce and a dozen AI startups. Across the street is a Chipotle; next door is a nightclub.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
-      "publishedAt": "Sat, 19 Dec 2026 14:00:39 GMT"
-    },
-    {
-      "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
-      "description": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a go-slow on visa approvals put in place by the Albanese government causing many personal and career turmoil. Nearly 90,000 UK backpackers came to Australia last year, among the beneficiaries of a generous working holidaymaker visa deal that exempts British travellers from a requirement to work for 88 days in regional areas to be granted a second and third year in the country.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
-      "publishedAt": "Sat, 19 Dec 2026 14:00:38 GMT"
+      "link": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+      "publishedAt": "Sun, 20 Dec 2026 14:31:02 GMT"
     }
   ],
   "sources": [
     {
-      "id": "guardian",
-      "name": "The Guardian World",
-      "siteUrl": "https://www.theguardian.com/world"
-    },
-    {
       "id": "bbc",
       "name": "BBC World",
       "siteUrl": "https://www.bbc.com/news/world"
+    },
+    {
+      "id": "npr",
+      "name": "NPR Top Stories",
+      "siteUrl": "https://www.npr.org/"
+    },
+    {
+      "id": "guardian",
+      "name": "The Guardian World",
+      "siteUrl": "https://www.theguardian.com/world"
     }
   ],
-  "theme": "nocturne",
-  "layout": "ticker",
-  "seed": "2026-12-19-4555da83",
-  "generatedAt": "2026-12-19T17:14:00.562Z"
+  "theme": "ember",
+  "layout": "orbit",
+  "seed": "2026-12-20-4555da99",
+  "generatedAt": "2026-12-20T17:27:11.387Z"
 }
