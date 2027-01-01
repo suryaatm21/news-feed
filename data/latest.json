@@ -1,219 +1,219 @@
 {
-  "date": "2026-12-31",
-  "localDateLabel": "Thursday, December 31, 2026",
-  "summary": "Today’s pulse tracks Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework, California's Rose Parade postponed for first time ever over relentless storm, and Cuba releases dissident arrested shortly after US attack on Havana base. Across Guardian, BBC, and NPR, the strongest repeated signals are boxes, phone, and arrest. In the background, End of the payphone? BT to scrap charges at all 10,000 UK phone boxes and At least 31 dead and dozens missing after avalanche buries Kashmir village keep the wider picture in motion.",
+  "date": "2027-01-01",
+  "localDateLabel": "Friday, January 1, 2027",
+  "summary": "Today’s pulse tracks Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say, Five people rushed to hospital after truck explodes on Manhattan street, and California starts new year drenched by powerful winter storm. Across BBC, Guardian, and Ars Technica, the strongest repeated signals are following, people, and street. In the background, Truck explosion in New York City injures eight people and Staff temporarily pulled out of UK embassy in Iran, says Foreign Office keep the wider picture in motion.",
   "headlines": [
     {
-      "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
-      "description": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals A dazzling display lit up the Harbour Bridge as other towns and cities across Australia marked the beginning of 2027 with their own celebrations.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-      "publishedAt": "Thu, 31 Dec 2026 19:04:51 GMT"
-    },
-    {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "description": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 18:59:27 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 20:09:27 GMT"
     },
     {
-      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-      "description": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition group, said on Thursday.",
+      "title": "Five people rushed to hospital after truck explodes on Manhattan street",
+      "description": "Vehicle extensively damaged in East Village, New York, but authorities say there does not appear to be any criminality Five people were rushed to the hospital after a box truck exploded on a street in the East Village neighborhood of Manhattan in New York city. The New York police department confirmed that police responded to a 911 call regarding an explosion that took place at approximately 11.31am EST outside 210 East 10th Street, between First and Second Avenues.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-      "publishedAt": "Thu, 31 Dec 2026 18:24:38 GMT"
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+      "publishedAt": "Fri, 01 Jan 2027 19:45:45 GMT"
     },
     {
-      "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-      "description": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027.",
+      "title": "California starts new year drenched by powerful winter storm",
+      "description": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern areas and releasing so much snow during a blizzard in the mountains that it was being measured in feet rather than inches. After a brief respite following three days of thunderstorms, meteorologists warned that the strongest rain was expected to begin around the time revelers rang in the new year at midnight, and last through much of Friday.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-      "publishedAt": "Thu, 31 Dec 2026 18:09:38 GMT"
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+      "publishedAt": "Fri, 01 Jan 2027 19:29:08 GMT"
     },
     {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "title": "Truck explosion in New York City injures eight people",
+      "description": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 17:53:40 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 19:12:43 GMT"
     },
     {
-      "title": "2026 was the year that AI became impossible to ignore",
-      "description": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
-      "sourceId": "npr",
-      "sourceName": "NPR Top Stories",
-      "sourceUrl": "https://www.npr.org/",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-      "publishedAt": "Thu, 31 Dec 2026 12:31:03 -0500"
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "description": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 19:10:11 GMT"
+    },
+    {
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "description": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "sourceId": "ars",
+      "sourceName": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/",
+      "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "publishedAt": "Fri, 01 Jan 2027 19:01:50 +0000"
     }
   ],
   "headlinePool": [
     {
-      "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
-      "description": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals A dazzling display lit up the Harbour Bridge as other towns and cities across Australia marked the beginning of 2027 with their own celebrations.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-      "publishedAt": "Thu, 31 Dec 2026 19:04:51 GMT"
-    },
-    {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "description": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 18:59:27 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 20:09:27 GMT"
     },
     {
-      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-      "description": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition group, said on Thursday.",
+      "title": "Five people rushed to hospital after truck explodes on Manhattan street",
+      "description": "Vehicle extensively damaged in East Village, New York, but authorities say there does not appear to be any criminality Five people were rushed to the hospital after a box truck exploded on a street in the East Village neighborhood of Manhattan in New York city. The New York police department confirmed that police responded to a 911 call regarding an explosion that took place at approximately 11.31am EST outside 210 East 10th Street, between First and Second Avenues.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-      "publishedAt": "Thu, 31 Dec 2026 18:24:38 GMT"
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+      "publishedAt": "Fri, 01 Jan 2027 19:45:45 GMT"
     },
     {
-      "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-      "description": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027.",
+      "title": "California starts new year drenched by powerful winter storm",
+      "description": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern areas and releasing so much snow during a blizzard in the mountains that it was being measured in feet rather than inches. After a brief respite following three days of thunderstorms, meteorologists warned that the strongest rain was expected to begin around the time revelers rang in the new year at midnight, and last through much of Friday.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-      "publishedAt": "Thu, 31 Dec 2026 18:09:38 GMT"
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+      "publishedAt": "Fri, 01 Jan 2027 19:29:08 GMT"
     },
     {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "title": "Truck explosion in New York City injures eight people",
+      "description": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 17:53:40 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 19:12:43 GMT"
     },
     {
-      "title": "2026 was the year that AI became impossible to ignore",
-      "description": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "description": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 19:10:11 GMT"
+    },
+    {
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "description": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "sourceId": "ars",
+      "sourceName": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/",
+      "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "publishedAt": "Fri, 01 Jan 2027 19:01:50 +0000"
+    },
+    {
+      "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+      "description": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit region in Indian-administered Kashmir, officials said as the number of casualties increased on Friday. At least 72 people have been ⁠killed by avalanches in the Gurez valley in the Himalayas, police said on Friday, with at least 10 people missing.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+      "publishedAt": "Fri, 01 Jan 2027 18:28:40 GMT"
+    },
+    {
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 18:18:02 GMT"
+    },
+    {
+      "title": "Virginia governor declares state of emergency to tackle cyber threats",
+      "description": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber threats”, making it the fifth state in the US to combat AI-powered attacks on government agencies in the past month. The Democrat issued the declaration on 31 December, and stated in a press release that the action “ensures Virginia can rapidly deploy resources, coordinate across all levels of government, and strengthen our defenses against bad actors and AI agents working to disrupt essential services”.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+      "publishedAt": "Fri, 01 Jan 2027 17:41:06 GMT"
+    },
+    {
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 17:37:50 GMT"
+    },
+    {
+      "title": "New Year&apos;s storm batters California with more drenching rains and a blizzard in the mountains",
+      "description": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.",
       "sourceId": "npr",
       "sourceName": "NPR Top Stories",
       "sourceUrl": "https://www.npr.org/",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-      "publishedAt": "Thu, 31 Dec 2026 12:31:03 -0500"
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+      "publishedAt": "Fri, 01 Jan 2027 12:24:12 -0500"
     },
     {
-      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-      "description": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
-      "sourceId": "npr",
-      "sourceName": "NPR Top Stories",
-      "sourceUrl": "https://www.npr.org/",
-      "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-      "publishedAt": "Thu, 31 Dec 2026 12:24:51 -0500"
-    },
-    {
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "description": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 31 Dec 2026 17:09:13 GMT"
+      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Fri, 01 Jan 2027 17:12:38 GMT"
     },
     {
-      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-      "description": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz. The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming military strikes on Iran.",
+      "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+      "description": "Party has ‘bulked up beyond belief’ according to one insider as Farage tries to reverse decline in polling figures How £72m from crypto billionaires is transforming Reform’s gameplan Reform UK has sharply increased its spending on online advertising and gone on a hiring spree since receiving £72m from two crypto billionaires, as the party seeks to reboot its flagging drive for power, Guardian analysis has found. Nigel Farage’s party appears to have rapidly raised its spending in the months since Christopher Harborne and Ben Delo each gave £36m in July , as it battles to reverse its plunge in the polls to lag behind Labour.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-      "publishedAt": "Thu, 31 Dec 2026 17:05:15 GMT"
+      "link": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+      "publishedAt": "Fri, 01 Jan 2027 17:06:05 GMT"
     },
     {
-      "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
-      "description": "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in Scotland Snow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on health services. Storm Eric will bring windy conditions across southern England and Wales, with snow possible at higher elevations, according to the Met Office.",
+      "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+      "description": "Hiring spree focused on professionalising infrastructure and creating media operation as it bids to make comeback Reform rapidly increases online advertising and goes on hiring spree after £72m donation If 2026 was Nigel Farage’s political annus horribilis, at least he ended it on a personal high – by getting married for the third time. But he badly needs his party to make a political comeback in 2027. The last six months were particularly grim for Reform UK, which was polling eight points ahead of Labour as recently as June. Then came Labour’s recovery under Andy Burnham, Restore Britain’s emergence as a hard-right rival and signs of life in the Conservative party.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-      "publishedAt": "Thu, 31 Dec 2026 17:03:59 GMT"
+      "link": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+      "publishedAt": "Fri, 01 Jan 2027 17:05:16 GMT"
     },
     {
-      "title": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
-      "description": "Exclusive: Former senior Met officer Neil Basu also says home secretary is undermining efforts to protect black and Asian communities Shabana Mahmood is putting police officers’ lives at risk and undermining efforts to protect black and Asian communities by lending credibility to claims of “two-tier policing”, a former Metropolitan police assistant commissioner has said. Neil Basu, once the Met police’s most senior minority ethnic officer, accused Andy Burnham’s government of sacrificing Labour’s commitment to tackling institutional racism. Police chiefs, he said, had a “blank cheque to do nothing” about discrimination.",
+      "title": "Police Christmas cards prompt suspects to hand themselves in",
+      "description": "Bedfordshire police sent cards to 50 people on wanted list urging them to surrender or be arrested A select few opened their Christmas cards to discover they were on a special list – their local police force’s most wanted. The list, put together by Bedfordshire police force, was considerably less festive than Santa Claus’s version. Under Operation Advent, police sent 50 Christmas cards to people wanted for a range of offences in the county, including possession of a weapon.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims",
-      "publishedAt": "Thu, 31 Dec 2026 17:00:01 GMT"
-    },
-    {
-      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-      "description": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday ceasefire. Despite the pause, Ukraine reported that Russian drones struck Kharkiv twice in a violation of the ceasefire, killing one child in a car, said Ihor Terekhov, the mayor of Ukraine’s second-largest city. Another strike wounded the child’s sibling and their father. Moscow also claimed violations.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-      "publishedAt": "Thu, 31 Dec 2026 15:55:50 GMT"
-    },
-    {
-      "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
-      "description": "London receives four times more investment per person from public financial institutions than West Midlands, research by Demos finds Andy Burnham will fail in his goal of achieving growth in every postcode unless Britain’s public financial institutions start spending less in London and channel more money into the rest of the country, a new report has found. Research from Demos estimated that the British Business Bank (BBB) and National Wealth Fund (NWF) collectively invest four times as much per person into the capital as into the West Midlands, creating a regional gap far wider than in Germany or France.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
-      "publishedAt": "Thu, 31 Dec 2026 15:51:05 GMT"
-    },
-    {
-      "title": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
-      "description": "Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year How to switch providers and is it worth it? Millions of households face an “intolerable” winter paying some of the highest gas charges on record, as the New Year’s Day rise in energy bills wipes out the government’s £100 energy support payments. With UK costs now among the highest in any developed economy, the energy secretary, Miatta Fahnbulleh, vowed to take action and “go further to fix our energy market” and bring prices in line with Europe by restoring public control.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
-      "publishedAt": "Thu, 31 Dec 2026 15:46:13 GMT"
-    },
-    {
-      "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-      "description": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving people tax breaks if they green their homes. Solar installation increased from a national capacity of 6.3GW in 2018 to 41.7GW in 2025 with solar now surpassing wind. Renewables represent 60% of Spain’s power capacity, resulting in Spain’s electricity prices remaining low and stable during the current energy crisis.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
-      "publishedAt": "Thu, 31 Dec 2026 15:38:06 GMT"
+      "link": "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
+      "publishedAt": "Fri, 01 Jan 2027 17:02:25 GMT"
     }
   ],
   "sources": [
-    {
-      "id": "guardian",
-      "name": "The Guardian World",
-      "siteUrl": "https://www.theguardian.com/world"
-    },
     {
       "id": "bbc",
       "name": "BBC World",
       "siteUrl": "https://www.bbc.com/news/world"
     },
     {
-      "id": "npr",
-      "name": "NPR Top Stories",
-      "siteUrl": "https://www.npr.org/"
+      "id": "guardian",
+      "name": "The Guardian World",
+      "siteUrl": "https://www.theguardian.com/world"
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "siteUrl": "https://arstechnica.com/"
     }
   ],
-  "theme": "newsprint",
-  "layout": "ticker",
-  "seed": "2026-12-31-4555dab9",
-  "generatedAt": "2026-12-31T20:03:50.260Z"
+  "theme": "ember",
+  "layout": "poster",
+  "seed": "2027-01-01-7a2d89bd",
+  "generatedAt": "2027-01-01T20:15:27.880Z"
 }
