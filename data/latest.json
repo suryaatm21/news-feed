@@ -1,219 +1,219 @@
 {
-  "date": "2027-01-01",
-  "localDateLabel": "Friday, January 1, 2027",
-  "summary": "Today’s pulse tracks Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say, Five people rushed to hospital after truck explodes on Manhattan street, and California starts new year drenched by powerful winter storm. Across BBC, Guardian, and Ars Technica, the strongest repeated signals are following, people, and street. In the background, Truck explosion in New York City injures eight people and Staff temporarily pulled out of UK embassy in Iran, says Foreign Office keep the wider picture in motion.",
+  "date": "2027-01-02",
+  "localDateLabel": "Saturday, January 2, 2027",
+  "summary": "Today’s pulse tracks Trump says Iran’s supreme leader is dead and that US military action will continue – live, Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't, and What we know about US and Israel's latest strikes on Iran. Across Guardian, BBC, and NPR, the strongest repeated signals are strikes, israel, and israeli. In the background, &apos;Whole Earth Catalog&apos; co-creator and tech visionary Stewart Brand dies at 88 and Global travel hit as US-Israeli strikes on Iran lead to multiple flight cancellations keep the wider picture in motion.",
   "headlines": [
     {
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "sourceId": "bbc",
-      "sourceName": "BBC World",
-      "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 01 Jan 2027 20:09:27 GMT"
-    },
-    {
-      "title": "Five people rushed to hospital after truck explodes on Manhattan street",
-      "description": "Vehicle extensively damaged in East Village, New York, but authorities say there does not appear to be any criminality Five people were rushed to the hospital after a box truck exploded on a street in the East Village neighborhood of Manhattan in New York city. The New York police department confirmed that police responded to a 911 call regarding an explosion that took place at approximately 11.31am EST outside 210 East 10th Street, between First and Second Avenues.",
+      "title": "Trump says Iran’s supreme leader is dead and that US military action will continue – live",
+      "description": "US president says Mojtaba Khamenei and ‘numerous of his high-ranking generals’ were killed as he adds US is ‘not leaving’ Iran Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.”",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
-      "publishedAt": "Fri, 01 Jan 2027 19:45:45 GMT"
+      "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "publishedAt": "Sat, 02 Jan 2027 18:29:53 GMT"
     },
     {
-      "title": "California starts new year drenched by powerful winter storm",
-      "description": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern areas and releasing so much snow during a blizzard in the mountains that it was being measured in feet rather than inches. After a brief respite following three days of thunderstorms, meteorologists warned that the strongest rain was expected to begin around the time revelers rang in the new year at midnight, and last through much of Friday.",
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "description": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 02 Jan 2027 17:56:26 GMT"
+    },
+    {
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "description": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
+      "sourceId": "bbc",
+      "sourceName": "BBC World",
+      "sourceUrl": "https://www.bbc.com/news/world",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 02 Jan 2027 17:48:09 GMT"
+    },
+    {
+      "title": "&apos;Whole Earth Catalog&apos; co-creator and tech visionary Stewart Brand dies at 88",
+      "description": "Brand helped shape the hippie movement and went on to inspire generations of technologists and thinkers, including Steve Jobs.",
+      "sourceId": "npr",
+      "sourceName": "NPR Top Stories",
+      "sourceUrl": "https://www.npr.org/",
+      "link": "https://www.npr.org/2027/01/02/nx-s1-5506165/stewart-brand-obituary-whole-earth-catalog",
+      "publishedAt": "Sat, 02 Jan 2027 12:42:23 -0500"
+    },
+    {
+      "title": "Global travel hit as US-Israeli strikes on Iran lead to multiple flight cancellations",
+      "description": "Resumption of hostilities causes major disruption to aviation industry in Middle East with significant impact beyond US and Israel attack Iran – latest updates The fresh wave of US and Israeli attacks on Iran has caused significant disruption to global travel after carriers responded by cancelling flights at one of the busiest times of year. Airlines have cancelled flights to and within the region, and some of the Gulf’s largest airports are facing disturbance after the 10-month conflict erupted once again .",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
-      "publishedAt": "Fri, 01 Jan 2027 19:29:08 GMT"
+      "link": "https://www.theguardian.com/world/2027/jan/02/middle-east-flights-cancelled-attacks-iran-us-israel",
+      "publishedAt": "Sat, 02 Jan 2027 17:31:26 GMT"
     },
     {
-      "title": "Truck explosion in New York City injures eight people",
-      "description": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
-      "sourceId": "bbc",
-      "sourceName": "BBC World",
-      "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 01 Jan 2027 19:12:43 GMT"
-    },
-    {
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "description": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-      "sourceId": "bbc",
-      "sourceName": "BBC World",
-      "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 01 Jan 2027 19:10:11 GMT"
-    },
-    {
-      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
-      "description": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
-      "sourceId": "ars",
-      "sourceName": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/",
-      "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
-      "publishedAt": "Fri, 01 Jan 2027 19:01:50 +0000"
+      "title": "Tehran retaliates: which countries have been targeted by Iran after US-Israel strikes?",
+      "description": "US embassies and military bases among targets in countries including Saudi Arabia, Oman and Bahrain US-Israel attacks on Iran – latest updates A huge wave of US-Israeli strikes on Iran has prompted a fierce backlash from Iran, with at least eight countries in the Middle East targeted in retaliatory drone and missile attacks. The joint strikes against Iran overnight on Saturday are a significant escalation in the war after a months-long lull.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+      "publishedAt": "Sat, 02 Jan 2027 17:07:59 GMT"
     }
   ],
   "headlinePool": [
     {
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "sourceId": "bbc",
-      "sourceName": "BBC World",
-      "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 01 Jan 2027 20:09:27 GMT"
-    },
-    {
-      "title": "Five people rushed to hospital after truck explodes on Manhattan street",
-      "description": "Vehicle extensively damaged in East Village, New York, but authorities say there does not appear to be any criminality Five people were rushed to the hospital after a box truck exploded on a street in the East Village neighborhood of Manhattan in New York city. The New York police department confirmed that police responded to a 911 call regarding an explosion that took place at approximately 11.31am EST outside 210 East 10th Street, between First and Second Avenues.",
+      "title": "Trump says Iran’s supreme leader is dead and that US military action will continue – live",
+      "description": "US president says Mojtaba Khamenei and ‘numerous of his high-ranking generals’ were killed as he adds US is ‘not leaving’ Iran Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.”",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
-      "publishedAt": "Fri, 01 Jan 2027 19:45:45 GMT"
+      "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "publishedAt": "Sat, 02 Jan 2027 18:29:53 GMT"
     },
     {
-      "title": "California starts new year drenched by powerful winter storm",
-      "description": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern areas and releasing so much snow during a blizzard in the mountains that it was being measured in feet rather than inches. After a brief respite following three days of thunderstorms, meteorologists warned that the strongest rain was expected to begin around the time revelers rang in the new year at midnight, and last through much of Friday.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
-      "publishedAt": "Fri, 01 Jan 2027 19:29:08 GMT"
-    },
-    {
-      "title": "Truck explosion in New York City injures eight people",
-      "description": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "description": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 01 Jan 2027 19:12:43 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 02 Jan 2027 17:56:26 GMT"
     },
     {
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "description": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "description": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 01 Jan 2027 19:10:11 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 02 Jan 2027 17:48:09 GMT"
     },
     {
-      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
-      "description": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
-      "sourceId": "ars",
-      "sourceName": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/",
-      "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
-      "publishedAt": "Fri, 01 Jan 2027 19:01:50 +0000"
-    },
-    {
-      "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
-      "description": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit region in Indian-administered Kashmir, officials said as the number of casualties increased on Friday. At least 72 people have been ⁠killed by avalanches in the Gurez valley in the Himalayas, police said on Friday, with at least 10 people missing.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
-      "publishedAt": "Fri, 01 Jan 2027 18:28:40 GMT"
-    },
-    {
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-      "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-      "sourceId": "bbc",
-      "sourceName": "BBC World",
-      "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 01 Jan 2027 18:18:02 GMT"
-    },
-    {
-      "title": "Virginia governor declares state of emergency to tackle cyber threats",
-      "description": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber threats”, making it the fifth state in the US to combat AI-powered attacks on government agencies in the past month. The Democrat issued the declaration on 31 December, and stated in a press release that the action “ensures Virginia can rapidly deploy resources, coordinate across all levels of government, and strengthen our defenses against bad actors and AI agents working to disrupt essential services”.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
-      "publishedAt": "Fri, 01 Jan 2027 17:41:06 GMT"
-    },
-    {
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "sourceId": "bbc",
-      "sourceName": "BBC World",
-      "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 01 Jan 2027 17:37:50 GMT"
-    },
-    {
-      "title": "New Year&apos;s storm batters California with more drenching rains and a blizzard in the mountains",
-      "description": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.",
+      "title": "&apos;Whole Earth Catalog&apos; co-creator and tech visionary Stewart Brand dies at 88",
+      "description": "Brand helped shape the hippie movement and went on to inspire generations of technologists and thinkers, including Steve Jobs.",
       "sourceId": "npr",
       "sourceName": "NPR Top Stories",
       "sourceUrl": "https://www.npr.org/",
-      "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
-      "publishedAt": "Fri, 01 Jan 2027 12:24:12 -0500"
+      "link": "https://www.npr.org/2027/01/02/nx-s1-5506165/stewart-brand-obituary-whole-earth-catalog",
+      "publishedAt": "Sat, 02 Jan 2027 12:42:23 -0500"
     },
     {
-      "title": "Inside Havana shipyard targeted by US strikes",
-      "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "title": "Global travel hit as US-Israeli strikes on Iran lead to multiple flight cancellations",
+      "description": "Resumption of hostilities causes major disruption to aviation industry in Middle East with significant impact beyond US and Israel attack Iran – latest updates The fresh wave of US and Israeli attacks on Iran has caused significant disruption to global travel after carriers responded by cancelling flights at one of the busiest times of year. Airlines have cancelled flights to and within the region, and some of the Gulf’s largest airports are facing disturbance after the 10-month conflict erupted once again .",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2027/jan/02/middle-east-flights-cancelled-attacks-iran-us-israel",
+      "publishedAt": "Sat, 02 Jan 2027 17:31:26 GMT"
+    },
+    {
+      "title": "Tehran retaliates: which countries have been targeted by Iran after US-Israel strikes?",
+      "description": "US embassies and military bases among targets in countries including Saudi Arabia, Oman and Bahrain US-Israel attacks on Iran – latest updates A huge wave of US-Israeli strikes on Iran has prompted a fierce backlash from Iran, with at least eight countries in the Middle East targeted in retaliatory drone and missile attacks. The joint strikes against Iran overnight on Saturday are a significant escalation in the war after a months-long lull.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+      "publishedAt": "Sat, 02 Jan 2027 17:07:59 GMT"
+    },
+    {
+      "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
+      "description": "US president has not articulated objective for strikes, but repeated complaints from Operation Epic Fury last year US and Israel attack Iran – latest updates It bears the hallmarks of regime change revisited – and for Iran’s revamped leadership, an attempted New Year’s Day massacre. Ten months after launching a war that he believed would herald the downfall of Tehran’s Islamic theocracy by killing off its leaders, Donald Trump is apparently taking a second stab at the same goal.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+      "publishedAt": "Sat, 02 Jan 2027 17:03:41 GMT"
+    },
+    {
+      "title": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+      "description": "The US leader has targeted an Iranian military only strengthened by previous attacks, and put Gulf states at risk again US-Israel attacks on Iran – latest updates Full report: US and Israel launch airstrikes against Iran As Donald Trump launched his third attempt in 19 months to wipe out Iran’s leadership, he likened the entire Islamic Revolutionary Guards Corps to a cancer that had to be eradicated. Judging by the lengthy list of those targeted, the aim was to remove the entire top echelon of Iran’s military leadership in the belief it is their ideology, and central role in Iranian politics, that has been preventing a diplomatic solution.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
+      "publishedAt": "Sat, 02 Jan 2027 16:57:35 GMT"
+    },
+    {
+      "title": "Climate denial thinktank advising Reform UK on environment policy",
+      "description": "Nigel Farage addressed Christmas gathering of Heartland UK which until last month was led by his friend Lois Perry A climate denial thinktank with close ties to the Trump administration is advising Reform UK at the highest level on environmental policies, the Guardian can reveal. Nigel Farage, the Reform leader, addressed the Heartland Institute at its first UK Christmas gathering, held at 55 Tufton Street in Westminster in December, and complained he had been treated like a witch in the Salem trials for his many years questioning climate action. “It’s marvellous to see you all here and I love you all,” he said.",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/politics/2027/jan/02/climate-denial-thinktank-heartland-reform-uk-nigel-farage",
+      "publishedAt": "Sat, 02 Jan 2027 16:00:52 GMT"
+    },
+    {
+      "title": "California storm washes away roads and floods homes as river levees fail",
+      "description": "Victorville residents affected by flooding from Mojave River while officials in Hesperia urge people to shelter in place Roads were washed away and homes were inundated in the California town of Victorville after levees failed along the Mojave River in San Bernardino county, about 80 miles (130km) north-east of Los Angeles, during a powerful winter storm on Friday. Sheriff’s officials urged residents to shelter in place as waters rose in neighboring Hesperia. A flood watch was put in place until at least 8pm local time on Saturday, according to the National Weather Service (NWS).",
+      "sourceId": "guardian",
+      "sourceName": "The Guardian World",
+      "sourceUrl": "https://www.theguardian.com/world",
+      "link": "https://www.theguardian.com/us-news/2027/jan/02/california-storm-flooding",
+      "publishedAt": "Sat, 02 Jan 2027 15:53:22 GMT"
+    },
+    {
+      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "description": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
       "sourceId": "bbc",
       "sourceName": "BBC World",
       "sourceUrl": "https://www.bbc.com/news/world",
-      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 01 Jan 2027 17:12:38 GMT"
+      "link": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 02 Jan 2027 15:20:32 GMT"
     },
     {
-      "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
-      "description": "Party has ‘bulked up beyond belief’ according to one insider as Farage tries to reverse decline in polling figures How £72m from crypto billionaires is transforming Reform’s gameplan Reform UK has sharply increased its spending on online advertising and gone on a hiring spree since receiving £72m from two crypto billionaires, as the party seeks to reboot its flagging drive for power, Guardian analysis has found. Nigel Farage’s party appears to have rapidly raised its spending in the months since Christopher Harborne and Ben Delo each gave £36m in July , as it battles to reverse its plunge in the polls to lag behind Labour.",
+      "title": "Photos: See the aftermath of U.S.-Israel strikes",
+      "description": "The Israeli military says it targeted Iranian Supreme Leader Mojtaba Khamenei in a strike in his home city of Mashhad.",
+      "sourceId": "npr",
+      "sourceName": "NPR Top Stories",
+      "sourceUrl": "https://www.npr.org/",
+      "link": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+      "publishedAt": "Sat, 02 Jan 2027 10:07:59 -0500"
+    },
+    {
+      "title": "Crackdown on employers short-changing UK workers over holiday pay",
+      "description": "Move by the new Fair Work Agency comes after questions raised over treatment of agency staff The UK’s new Fair Work Agency is launching a 2027 assault on employers suspected of withholding holiday pay, in an attempt to limit the apparent short-changing of low-paid workers. The nascent agency, which the government said would contribute to “the biggest overhaul of workers’ rights in generations”, combines previously separate enforcement organisations including HMRC’s minimum wage unit and the Gangmasters and Labour Abuse Authority (GLAA).",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
-      "publishedAt": "Fri, 01 Jan 2027 17:06:05 GMT"
+      "link": "https://www.theguardian.com/business/2027/jan/02/employers-uk-holiday-pay-move-by-the-new-fair-work-agency",
+      "publishedAt": "Sat, 02 Jan 2027 14:00:51 GMT"
     },
     {
-      "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
-      "description": "Hiring spree focused on professionalising infrastructure and creating media operation as it bids to make comeback Reform rapidly increases online advertising and goes on hiring spree after £72m donation If 2026 was Nigel Farage’s political annus horribilis, at least he ended it on a personal high – by getting married for the third time. But he badly needs his party to make a political comeback in 2027. The last six months were particularly grim for Reform UK, which was polling eight points ahead of Labour as recently as June. Then came Labour’s recovery under Andy Burnham, Restore Britain’s emergence as a hard-right rival and signs of life in the Conservative party.",
+      "title": "Trump says attacks on Iran will continue until &apos;total victory&apos;",
+      "description": "Secretary of Defense Pete Hegseth said there will be no negotiation. Administration officials describe the renewed attacks as necessary for preventing potential threats.",
+      "sourceId": "npr",
+      "sourceName": "NPR Top Stories",
+      "sourceUrl": "https://www.npr.org/",
+      "link": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+      "publishedAt": "Sat, 02 Jan 2027 08:06:16 -0500"
+    },
+    {
+      "title": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+      "description": "Four ex-policymakers voice concerns over UK’s record on tackling inflation amid forecasts it could reach 5% next year Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027 The Bank of England is facing the biggest challenge to its credibility among the world’s leading central banks, former senior policymakers at Threadneedle Street have warned. Four former officials at the UK central bank told the Guardian it was facing the toughest test of its inflation-fighting credentials among G7 institutions as the conflict in the Middle East rattles the global economy.",
       "sourceId": "guardian",
       "sourceName": "The Guardian World",
       "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
-      "publishedAt": "Fri, 01 Jan 2027 17:05:16 GMT"
-    },
-    {
-      "title": "Police Christmas cards prompt suspects to hand themselves in",
-      "description": "Bedfordshire police sent cards to 50 people on wanted list urging them to surrender or be arrested A select few opened their Christmas cards to discover they were on a special list – their local police force’s most wanted. The list, put together by Bedfordshire police force, was considerably less festive than Santa Claus’s version. Under Operation Advent, police sent 50 Christmas cards to people wanted for a range of offences in the county, including possession of a weapon.",
-      "sourceId": "guardian",
-      "sourceName": "The Guardian World",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "link": "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
-      "publishedAt": "Fri, 01 Jan 2027 17:02:25 GMT"
+      "link": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+      "publishedAt": "Sat, 02 Jan 2027 13:00:48 GMT"
     }
   ],
   "sources": [
-    {
-      "id": "bbc",
-      "name": "BBC World",
-      "siteUrl": "https://www.bbc.com/news/world"
-    },
     {
       "id": "guardian",
       "name": "The Guardian World",
       "siteUrl": "https://www.theguardian.com/world"
     },
     {
-      "id": "ars",
-      "name": "Ars Technica",
-      "siteUrl": "https://arstechnica.com/"
+      "id": "bbc",
+      "name": "BBC World",
+      "siteUrl": "https://www.bbc.com/news/world"
+    },
+    {
+      "id": "npr",
+      "name": "NPR Top Stories",
+      "siteUrl": "https://www.npr.org/"
     }
   ],
   "theme": "ember",
-  "layout": "poster",
-  "seed": "2027-01-01-7a2d89bd",
-  "generatedAt": "2027-01-01T20:15:27.880Z"
+  "layout": "ticker",
+  "seed": "2027-01-02-7a2d89be",
+  "generatedAt": "2027-01-02T18:38:59.248Z"
 }
